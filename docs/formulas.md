@@ -1,3 +1,11 @@
+---
+title: Formula reference
+description: Every function and way of referring to fields in WebberZone Calculated Fields for ACF.
+permalink: /formulas/
+---
+
+<div class="home-section" markdown="1">
+
 # Formula reference
 
 Enter a formula in the **Formula** setting of any ACF field. The result is stored in that field when the object is saved.
@@ -249,3 +257,5 @@ If every field a formula reads is blank, the formula field keeps its submitted o
 | `fv(rate, periods, payment, pv, type)` | Future value. | `fv(0.01, 12, -100)` gives `1268.250301319697` |
 | `pv(rate, periods, payment, fv, type)` | Present value. | `pv(0.01, 12, -100)` gives `1125.50774734846` |
 | `npv(rate, values...)` | Net present value of cash flows. | `npv(0.1, 110, 121)` gives `200` |
+
+</div>

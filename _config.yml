@@ -29,7 +29,6 @@ exclude:
   - phpcompat-tools
   - includes
   - tests
-  - docs
   - wporg-assets
   - assets/*.png
   - languages

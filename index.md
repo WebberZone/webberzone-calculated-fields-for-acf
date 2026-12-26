@@ -23,7 +23,7 @@ permalink: /
   <div class="feature-grid">
     <div class="feature-card">
       <h3>Over 150 functions</h3>
-      <p>Maths, logic, lists, text, dates and money. <a href="https://github.com/WebberZone/webberzone-calculated-fields-for-acf/blob/master/docs/formulas.md" target="_blank">Read the reference</a>.</p>
+      <p>Maths, logic, lists, text, dates and money. <a href="{{ '/formulas/' | relative_url }}">Read the reference</a>.</p>
     </div>
     <div class="feature-card">
       <h3>Repeaters and related posts</h3>
@@ -34,6 +34,9 @@ permalink: /
       <p>Search the functions, try a formula with sample values and check your site without changing anything.</p>
     </div>
   </div>
+
+  <img class="screenshot" src="{{ '/site-assets/img/screenshot-formula-field.png' | relative_url }}" alt="Quantity 3, price 24.5 and tax 13 percent, with the read-only Total field calculated as 83.06" width="912" height="140">
+  <p style="color:var(--wz-warm-grey); max-width:64ch;">The Total field uses <code>round(quantity * price * (1 + tax / 100), 2)</code>.</p>
 </div>
 
 <div class="home-section" style="padding-top:0;">
