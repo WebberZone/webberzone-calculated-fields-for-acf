@@ -1,0 +1,9 @@
+parameters:
+    level: 5
+    paths:
+        - webberzone-calculated-fields-for-acf.php
+        - includes/
+    scanDirectories:
+        - includes
+    bootstrapFiles:
+        - phpstan-bootstrap.php

@@ -1,0 +1,7 @@
+== Changelog ==
+
+= 1.0.0 =
+
+Release date: 26 December 2026
+
+* Feature: First release.

@@ -1,0 +1,17 @@
+# Ignore vendor
+/vendor/
+
+# Jekyll
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+
+# Tooling
+/phpcompat-tools/
+/build/
+.phpunit.result.cache
+
+# Claude AI
+.claude/
+.jekyll-cache/
+_site/

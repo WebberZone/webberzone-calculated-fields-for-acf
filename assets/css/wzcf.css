@@ -1,0 +1,17 @@
+.acf-field.wzcf-readonly > .acf-input {
+	pointer-events: none;
+	opacity: 0.75;
+}
+
+.wzcf-validation {
+	margin: 4px 0 0;
+	color: #b32d2e;
+}
+
+.wzcf-page .wzcf-output {
+	font-weight: 600;
+}
+
+.wzcf-reference code {
+	white-space: normal;
+}

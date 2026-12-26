@@ -1,0 +1,50 @@
+title: WebberZone Calculated Fields for ACF
+description: "Documentation for WebberZone Calculated Fields for ACF: formulas for Advanced Custom Fields."
+url: https://webberzone.github.io
+baseurl: /webberzone-calculated-fields-for-acf
+
+plugin_name: WebberZone Calculated Fields for ACF
+plugin_slug: webberzone-calculated-fields-for-acf
+
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - build
+  - phpunit
+  - phpcompat-tools
+  - includes
+  - tests
+  - docs
+  - wporg-assets
+  - assets/*.png
+  - languages
+  - assets/images
+  - assets/css
+  - assets/js
+  - build-zip.sh
+  - composer.json
+  - composer.lock
+  - readme.txt
+  - changelog.txt
+  - phpstan-bootstrap.php
+  - "*.php"
+  - "*.dist"
+  - "*.neon"
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md

@@ -1,0 +1,1064 @@
+# Copyright (C) 2026 WebberZone
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-25T17:13:20+00:00\n"
+"Project-Id-Version: WebberZone Calculated Fields for ACF 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/webberzone-calculated-fields-for-acf\n"
+"X-Domain: webberzone-calculated-fields-for-acf\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: webberzone-calculated-fields-for-acf.php:14
+msgid "WebberZone Calculated Fields for ACF"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: webberzone-calculated-fields-for-acf.php:15
+msgid "https://github.com/WebberZone/webberzone-calculated-fields-for-acf"
+msgstr ""
+
+#. Description of the plugin
+#: webberzone-calculated-fields-for-acf.php:16
+msgid "Calculate Advanced Custom Fields values with formulas: maths, logic, text, dates, repeaters and related posts."
+msgstr ""
+
+#. Author of the plugin
+#: webberzone-calculated-fields-for-acf.php:18
+msgid "WebberZone"
+msgstr ""
+
+#. Author URI of the plugin
+#: webberzone-calculated-fields-for-acf.php:19
+msgid "https://webberzone.com"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:64
+#: includes/admin/class-admin-page.php:65
+#: includes/admin/views/page.php:29
+msgid "Calculated Fields"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:96
+msgid "Result:"
+msgstr ""
+
+#. translators: %s: Character position.
+#: includes/admin/class-admin-page.php:98
+#, php-format
+msgid "at character %s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:99
+msgid "The request failed. Reload the page and try again."
+msgstr ""
+
+#. translators: 1: Formula fields, 2: Problems.
+#: includes/admin/class-admin-page.php:101
+#, php-format
+msgid "%1$s formula field(s), %2$s problem(s)."
+msgstr ""
+
+#. translators: 1: Objects compared, 2: Total objects, 3: Differences.
+#: includes/admin/class-admin-page.php:103
+#, php-format
+msgid "%1$s of %2$s compared, %3$s value(s) differ."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:104
+#: includes/cli/class-cli.php:65
+msgid "Check complete. Nothing was changed."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:105
+#: includes/cli/class-cli.php:150
+msgid "(float precision only)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:106
+msgid "Could not be calculated:"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:135
+msgid "Formulas"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:157
+msgid "Documentation"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:158
+msgid "Support"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:45
+#: includes/admin/views/page.php:39
+msgid "Formula"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:46
+msgid "Refer to other fields by their field name, for example: quantity * price"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:47
+msgid "Functions and operators"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:57
+msgid "Read only"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:58
+msgid "Make this field read only"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:68
+msgid "Decimals"
+msgstr ""
+
+#: includes/admin/class-field-settings.php:69
+msgid "Round the formula result to this many places. Leave empty for no rounding."
+msgstr ""
+
+#. translators: 1: Error message, 2: Character position.
+#: includes/admin/class-rest-controller.php:135
+#, php-format
+msgid "%1$s (at character %2$d)"
+msgstr ""
+
+#: includes/admin/reference-strings.php:14
+msgid "Returns then when the condition is true, otherwise else (blank when omitted)."
+msgstr ""
+
+#: includes/admin/reference-strings.php:15
+msgid "Returns the value after the first true condition. A final single argument is the fallback."
+msgstr ""
+
+#: includes/admin/reference-strings.php:16
+msgid "Returns the result of the first case equal to the value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:17
+msgid "Returns the fallback when the value cannot be calculated."
+msgstr ""
+
+#: includes/admin/reference-strings.php:18
+msgid "Returns the first argument that is not blank."
+msgstr ""
+
+#: includes/admin/reference-strings.php:19
+msgid "Returns the argument at the 1-based index."
+msgstr ""
+
+#: includes/admin/reference-strings.php:20
+msgid "True when every value is true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:21
+msgid "True when any value is true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:22
+msgid "Reverses a true or false value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:23
+msgid "True when an odd number of values are true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:24
+msgid "True when the value is blank."
+msgstr ""
+
+#: includes/admin/reference-strings.php:25
+msgid "True when the value is a number."
+msgstr ""
+
+#: includes/admin/reference-strings.php:26
+msgid "True when x lies from low to high inclusive."
+msgstr ""
+
+#: includes/admin/reference-strings.php:27
+msgid "True when x equals any of the values."
+msgstr ""
+
+#: includes/admin/reference-strings.php:28
+msgid "Absolute value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:29
+msgid "-1, 0 or 1."
+msgstr ""
+
+#: includes/admin/reference-strings.php:30
+msgid "Square root."
+msgstr ""
+
+#: includes/admin/reference-strings.php:31
+msgid "Cube root."
+msgstr ""
+
+#: includes/admin/reference-strings.php:32
+msgid "e to the power of x."
+msgstr ""
+
+#: includes/admin/reference-strings.php:33
+msgid "Natural logarithm."
+msgstr ""
+
+#: includes/admin/reference-strings.php:34
+msgid "Logarithm; natural when no base is given."
+msgstr ""
+
+#: includes/admin/reference-strings.php:35
+msgid "Base 10 logarithm."
+msgstr ""
+
+#: includes/admin/reference-strings.php:36
+msgid "Base 2 logarithm."
+msgstr ""
+
+#: includes/admin/reference-strings.php:37
+msgid "x to the power of y."
+msgstr ""
+
+#: includes/admin/reference-strings.php:38
+msgid "Remainder with the sign of y; works with decimals."
+msgstr ""
+
+#: includes/admin/reference-strings.php:39
+msgid "Rounds down to a whole number."
+msgstr ""
+
+#: includes/admin/reference-strings.php:40
+msgid "Cuts off decimals."
+msgstr ""
+
+#: includes/admin/reference-strings.php:41
+msgid "Rounds half away from zero."
+msgstr ""
+
+#: includes/admin/reference-strings.php:42
+msgid "Rounds away from zero."
+msgstr ""
+
+#: includes/admin/reference-strings.php:43
+msgid "Rounds towards zero."
+msgstr ""
+
+#: includes/admin/reference-strings.php:44
+msgid "Rounds up, optionally to a multiple of step."
+msgstr ""
+
+#: includes/admin/reference-strings.php:45
+msgid "Rounds down, optionally to a multiple of step."
+msgstr ""
+
+#: includes/admin/reference-strings.php:46
+msgid "Rounds to the nearest multiple."
+msgstr ""
+
+#: includes/admin/reference-strings.php:47
+msgid "Keeps x within a range."
+msgstr ""
+
+#: includes/admin/reference-strings.php:48
+msgid "Factorial of n (up to 170)."
+msgstr ""
+
+#: includes/admin/reference-strings.php:49
+msgid "Greatest common divisor."
+msgstr ""
+
+#: includes/admin/reference-strings.php:50
+msgid "Least common multiple."
+msgstr ""
+
+#: includes/admin/reference-strings.php:51
+msgid "Length of the hypotenuse."
+msgstr ""
+
+#: includes/admin/reference-strings.php:52
+msgid "Radians to degrees."
+msgstr ""
+
+#: includes/admin/reference-strings.php:53
+msgid "Degrees to radians."
+msgstr ""
+
+#: includes/admin/reference-strings.php:54
+msgid "The constant pi."
+msgstr ""
+
+#: includes/admin/reference-strings.php:55
+msgid "The constant e."
+msgstr ""
+
+#: includes/admin/reference-strings.php:56
+msgid "Sine (radians)."
+msgstr ""
+
+#: includes/admin/reference-strings.php:57
+msgid "Cosine."
+msgstr ""
+
+#: includes/admin/reference-strings.php:58
+msgid "Tangent."
+msgstr ""
+
+#: includes/admin/reference-strings.php:59
+msgid "Cotangent."
+msgstr ""
+
+#: includes/admin/reference-strings.php:60
+msgid "Secant."
+msgstr ""
+
+#: includes/admin/reference-strings.php:61
+msgid "Cosecant."
+msgstr ""
+
+#: includes/admin/reference-strings.php:62
+msgid "Inverse sine. Also arcsin."
+msgstr ""
+
+#: includes/admin/reference-strings.php:63
+msgid "Inverse cosine. Also arccos."
+msgstr ""
+
+#: includes/admin/reference-strings.php:64
+msgid "Inverse tangent. Also arctan."
+msgstr ""
+
+#: includes/admin/reference-strings.php:65
+msgid "Angle of the point (x, y)."
+msgstr ""
+
+#: includes/admin/reference-strings.php:66
+msgid "Inverse cotangent."
+msgstr ""
+
+#: includes/admin/reference-strings.php:67
+msgid "Inverse secant."
+msgstr ""
+
+#: includes/admin/reference-strings.php:68
+msgid "Inverse cosecant."
+msgstr ""
+
+#: includes/admin/reference-strings.php:69
+msgid "Hyperbolic sine."
+msgstr ""
+
+#: includes/admin/reference-strings.php:70
+msgid "Hyperbolic cosine."
+msgstr ""
+
+#: includes/admin/reference-strings.php:71
+msgid "Hyperbolic tangent."
+msgstr ""
+
+#: includes/admin/reference-strings.php:72
+msgid "Inverse hyperbolic sine. Also arcsinh."
+msgstr ""
+
+#: includes/admin/reference-strings.php:73
+msgid "Inverse hyperbolic cosine. Also arccosh."
+msgstr ""
+
+#: includes/admin/reference-strings.php:74
+msgid "Inverse hyperbolic tangent. Also arctanh."
+msgstr ""
+
+#: includes/admin/reference-strings.php:75
+msgid "Adds the values."
+msgstr ""
+
+#: includes/admin/reference-strings.php:76
+msgid "Multiplies the values."
+msgstr ""
+
+#: includes/admin/reference-strings.php:77
+msgid "Sum divided by the number of values or rows."
+msgstr ""
+
+#: includes/admin/reference-strings.php:78
+msgid "Same as average."
+msgstr ""
+
+#: includes/admin/reference-strings.php:79
+msgid "Middle value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:80
+msgid "Most frequent value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:81
+msgid "Smallest value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:82
+msgid "Largest value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:83
+msgid "Number of values or rows, blanks included."
+msgstr ""
+
+#: includes/admin/reference-strings.php:84
+msgid "Number of values that are not blank."
+msgstr ""
+
+#: includes/admin/reference-strings.php:85
+msgid "Number of blank values."
+msgstr ""
+
+#: includes/admin/reference-strings.php:86
+msgid "Number of true conditions, for example countif(rows.qty > 5)."
+msgstr ""
+
+#: includes/admin/reference-strings.php:87
+msgid "Adds values where the condition is true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:88
+msgid "Averages values where the condition is true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:89
+msgid "Smallest value where the condition is true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:90
+msgid "Largest value where the condition is true."
+msgstr ""
+
+#: includes/admin/reference-strings.php:91
+msgid "Sample standard deviation."
+msgstr ""
+
+#: includes/admin/reference-strings.php:92
+msgid "Population standard deviation."
+msgstr ""
+
+#: includes/admin/reference-strings.php:93
+msgid "Sample variance."
+msgstr ""
+
+#: includes/admin/reference-strings.php:94
+msgid "Population variance."
+msgstr ""
+
+#: includes/admin/reference-strings.php:95
+msgid "k-th largest value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:96
+msgid "k-th smallest value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:97
+msgid "First value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:98
+msgid "Last value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:99
+msgid "Value at the 1-based position n."
+msgstr ""
+
+#: includes/admin/reference-strings.php:100
+msgid "Joins values as text. The separator defaults to a comma and space."
+msgstr ""
+
+#: includes/admin/reference-strings.php:101
+msgid "Removes repeated values."
+msgstr ""
+
+#: includes/admin/reference-strings.php:102
+msgid "Multiplies lists item by item and adds the results."
+msgstr ""
+
+#: includes/admin/reference-strings.php:103
+msgid "Average of values weighted by weights."
+msgstr ""
+
+#: includes/admin/reference-strings.php:104
+msgid "Number of the current repeater row, from 1."
+msgstr ""
+
+#: includes/admin/reference-strings.php:105
+msgid "Sum of x over the repeater rows up to the current one."
+msgstr ""
+
+#: includes/admin/reference-strings.php:106
+msgid "Joins values as text."
+msgstr ""
+
+#: includes/admin/reference-strings.php:107
+msgid "Upper case."
+msgstr ""
+
+#: includes/admin/reference-strings.php:108
+msgid "Lower case."
+msgstr ""
+
+#: includes/admin/reference-strings.php:109
+msgid "Capitalises each word."
+msgstr ""
+
+#: includes/admin/reference-strings.php:110
+msgid "Removes leading and trailing spaces."
+msgstr ""
+
+#: includes/admin/reference-strings.php:111
+msgid "First n characters."
+msgstr ""
+
+#: includes/admin/reference-strings.php:112
+msgid "Last n characters."
+msgstr ""
+
+#: includes/admin/reference-strings.php:113
+msgid "Characters from a 1-based position."
+msgstr ""
+
+#: includes/admin/reference-strings.php:114
+msgid "Number of characters."
+msgstr ""
+
+#: includes/admin/reference-strings.php:115
+msgid "Replaces characters by position."
+msgstr ""
+
+#: includes/admin/reference-strings.php:116
+msgid "Replaces text that matches."
+msgstr ""
+
+#: includes/admin/reference-strings.php:117
+msgid "True when text contains search, ignoring case."
+msgstr ""
+
+#: includes/admin/reference-strings.php:118
+msgid "True when text starts with search, ignoring case."
+msgstr ""
+
+#: includes/admin/reference-strings.php:119
+msgid "True when text ends with search, ignoring case."
+msgstr ""
+
+#: includes/admin/reference-strings.php:120
+msgid "1-based position of search in text, 0 when absent."
+msgstr ""
+
+#: includes/admin/reference-strings.php:121
+msgid "Repeats text."
+msgstr ""
+
+#: includes/admin/reference-strings.php:122
+msgid "Pads the start to a length."
+msgstr ""
+
+#: includes/admin/reference-strings.php:123
+msgid "Pads the end to a length."
+msgstr ""
+
+#: includes/admin/reference-strings.php:124
+msgid "Formats a number with a pattern of 0, #, comma, point and %."
+msgstr ""
+
+#: includes/admin/reference-strings.php:125
+msgid "Formats a number with separators."
+msgstr ""
+
+#: includes/admin/reference-strings.php:126
+msgid "Reads a number from text such as \"1,234.50\" or \"12%\"."
+msgstr ""
+
+#: includes/admin/reference-strings.php:127
+msgid "The amount in English words, with cents as a fraction of 100."
+msgstr ""
+
+#: includes/admin/reference-strings.php:128
+msgid "The amount in words with currency names."
+msgstr ""
+
+#: includes/admin/reference-strings.php:129
+msgid "Label of a select, radio, checkbox or button group value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:130
+msgid "Today in the site timezone, as of the last save."
+msgstr ""
+
+#: includes/admin/reference-strings.php:131
+msgid "Current date and time, as of the last save."
+msgstr ""
+
+#: includes/admin/reference-strings.php:132
+msgid "Builds a date."
+msgstr ""
+
+#: includes/admin/reference-strings.php:133
+msgid "Year."
+msgstr ""
+
+#: includes/admin/reference-strings.php:134
+msgid "Month, 1 to 12."
+msgstr ""
+
+#: includes/admin/reference-strings.php:135
+msgid "Day of the month."
+msgstr ""
+
+#: includes/admin/reference-strings.php:136
+msgid "Hour, 0 to 23."
+msgstr ""
+
+#: includes/admin/reference-strings.php:137
+msgid "Minute."
+msgstr ""
+
+#: includes/admin/reference-strings.php:138
+msgid "Second."
+msgstr ""
+
+#: includes/admin/reference-strings.php:139
+msgid "Day of the week, 1 (Monday) to 7 (Sunday)."
+msgstr ""
+
+#: includes/admin/reference-strings.php:140
+msgid "ISO week number."
+msgstr ""
+
+#: includes/admin/reference-strings.php:141
+msgid "Quarter, 1 to 4."
+msgstr ""
+
+#: includes/admin/reference-strings.php:142
+msgid "Day of the year, from 1."
+msgstr ""
+
+#: includes/admin/reference-strings.php:143
+msgid "Adds days (default), weeks, months, years, hours, minutes or seconds."
+msgstr ""
+
+#: includes/admin/reference-strings.php:144
+msgid "Whole units from one date to another; days by default."
+msgstr ""
+
+#: includes/admin/reference-strings.php:145
+msgid "Calendar days from start to end."
+msgstr ""
+
+#: includes/admin/reference-strings.php:146
+msgid "Completed years, today unless a date is given."
+msgstr ""
+
+#: includes/admin/reference-strings.php:147
+msgid "Last day of the month, a number of months away."
+msgstr ""
+
+#: includes/admin/reference-strings.php:148
+msgid "First day of the month, a number of months away."
+msgstr ""
+
+#: includes/admin/reference-strings.php:149
+msgid "Monday to Friday days between two dates, inclusive."
+msgstr ""
+
+#: includes/admin/reference-strings.php:150
+msgid "The date n working days away."
+msgstr ""
+
+#: includes/admin/reference-strings.php:151
+msgid "Formats a date with PHP date characters."
+msgstr ""
+
+#: includes/admin/reference-strings.php:152
+msgid "True on Saturday or Sunday."
+msgstr ""
+
+#: includes/admin/reference-strings.php:153
+msgid "p percent of x."
+msgstr ""
+
+#: includes/admin/reference-strings.php:154
+msgid "part as a percentage of whole."
+msgstr ""
+
+#: includes/admin/reference-strings.php:155
+msgid "Percentage change from old to new."
+msgstr ""
+
+#: includes/admin/reference-strings.php:156
+msgid "Profit as a percentage of price."
+msgstr ""
+
+#: includes/admin/reference-strings.php:157
+msgid "Profit as a percentage of cost."
+msgstr ""
+
+#: includes/admin/reference-strings.php:158
+msgid "Adds a percentage rate."
+msgstr ""
+
+#: includes/admin/reference-strings.php:159
+msgid "Removes an included percentage rate."
+msgstr ""
+
+#: includes/admin/reference-strings.php:160
+msgid "Takes off a percentage."
+msgstr ""
+
+#: includes/admin/reference-strings.php:161
+msgid "Loan payment per period."
+msgstr ""
+
+#: includes/admin/reference-strings.php:162
+msgid "Future value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:163
+msgid "Present value."
+msgstr ""
+
+#: includes/admin/reference-strings.php:164
+msgid "Net present value of cash flows."
+msgstr ""
+
+#: includes/admin/views/page.php:17
+msgid "Arithmetic. ^ is a power and works right to left."
+msgstr ""
+
+#: includes/admin/views/page.php:18
+msgid "Remainder of whole numbers."
+msgstr ""
+
+#: includes/admin/views/page.php:19
+msgid "A number written against a name or bracket multiplies."
+msgstr ""
+
+#: includes/admin/views/page.php:20
+msgid "Joins text."
+msgstr ""
+
+#: includes/admin/views/page.php:21
+msgid "Comparisons, giving 1 or 0."
+msgstr ""
+
+#: includes/admin/views/page.php:22
+msgid "Logic."
+msgstr ""
+
+#: includes/admin/views/page.php:23
+msgid "Fields in groups, containing rows and repeater columns."
+msgstr ""
+
+#: includes/admin/views/page.php:24
+msgid "A field of a related post."
+msgstr ""
+
+#: includes/admin/views/page.php:25
+msgid "The current post, an options page, and names with special characters."
+msgstr ""
+
+#: includes/admin/views/page.php:31
+#: includes/admin/views/page.php:36
+msgid "Formula tester"
+msgstr ""
+
+#: includes/admin/views/page.php:32
+#: includes/admin/views/page.php:48
+#: webberzone-calculated-fields-for-acf.php:137
+msgid "Check my site"
+msgstr ""
+
+#: includes/admin/views/page.php:33
+#: includes/admin/views/page.php:63
+msgid "Reference"
+msgstr ""
+
+#: includes/admin/views/page.php:37
+msgid "Try a formula with sample values. Nothing is stored. Related posts and options pages are not available here. A field whose inputs are all blank is left as it is, but the tester shows the calculated result, such as 0."
+msgstr ""
+
+#: includes/admin/views/page.php:41
+msgid "Sample values: one \"name = value\" per line, or a JSON object for repeaters and groups."
+msgstr ""
+
+#: includes/admin/views/page.php:44
+msgid "Calculate"
+msgstr ""
+
+#: includes/admin/views/page.php:49
+msgid "Checks every formula, then compares stored values with recalculated ones. It changes nothing. Keep this page open until it finishes."
+msgstr ""
+
+#: includes/admin/views/page.php:50
+msgid "Run check"
+msgstr ""
+
+#: includes/admin/views/page.php:55
+msgid "Object"
+msgstr ""
+
+#: includes/admin/views/page.php:56
+msgid "Field"
+msgstr ""
+
+#: includes/admin/views/page.php:57
+msgid "Stored"
+msgstr ""
+
+#: includes/admin/views/page.php:58
+msgid "Recalculated"
+msgstr ""
+
+#: includes/admin/views/page.php:64
+msgid "Search functions and operators"
+msgstr ""
+
+#: includes/admin/views/page.php:68
+msgid "Function or operator"
+msgstr ""
+
+#: includes/admin/views/page.php:69
+msgid "What it does"
+msgstr ""
+
+#: includes/admin/views/page.php:70
+msgid "Example"
+msgstr ""
+
+#: includes/class-formula-tester.php:41
+msgid "The sample values could not be read."
+msgstr ""
+
+#: includes/class-messages.php:36
+msgid "Formula is too long."
+msgstr ""
+
+#: includes/class-messages.php:37
+msgid "Formula is empty."
+msgstr ""
+
+#: includes/class-messages.php:38
+msgid "Formula is nested too deeply."
+msgstr ""
+
+#: includes/class-messages.php:39
+msgid "Formula ends unexpectedly."
+msgstr ""
+
+#: includes/class-messages.php:40
+msgid "Unexpected character."
+msgstr ""
+
+#: includes/class-messages.php:41
+msgid "Unexpected input."
+msgstr ""
+
+#. translators: %s: Text found in the formula.
+#: includes/class-messages.php:43
+#, php-format
+msgid "Unexpected '%s'."
+msgstr ""
+
+#: includes/class-messages.php:44
+msgid "Expected ')'."
+msgstr ""
+
+#: includes/class-messages.php:45
+msgid "Expected a field name."
+msgstr ""
+
+#. translators: %s: Function name.
+#: includes/class-messages.php:47
+#, php-format
+msgid "Wrong number of arguments for %s()."
+msgstr ""
+
+#: includes/class-messages.php:48
+msgid "A list cannot be used as a single value."
+msgstr ""
+
+#: includes/class-messages.php:49
+msgid "Choose index out of range."
+msgstr ""
+
+#: includes/class-messages.php:50
+msgid "Date out of range."
+msgstr ""
+
+#: includes/class-messages.php:51
+msgid "Division by zero."
+msgstr ""
+
+#: includes/class-messages.php:52
+msgid "Formula takes too long to calculate."
+msgstr ""
+
+#: includes/class-messages.php:53
+msgid "Invalid date."
+msgstr ""
+
+#: includes/class-messages.php:54
+msgid "Invalid formula."
+msgstr ""
+
+#: includes/class-messages.php:55
+msgid "Not a date."
+msgstr ""
+
+#: includes/class-messages.php:56
+msgid "Number is too large to write in words."
+msgstr ""
+
+#: includes/class-messages.php:57
+msgid "Position out of range."
+msgstr ""
+
+#: includes/class-messages.php:58
+msgid "Result is not a number."
+msgstr ""
+
+#: includes/class-messages.php:59
+msgid "Text is too long."
+msgstr ""
+
+#: includes/class-messages.php:60
+msgid "This only works inside a repeater row."
+msgstr ""
+
+#: includes/class-messages.php:61
+msgid "Too many dependent formulas."
+msgstr ""
+
+#: includes/class-messages.php:62
+msgid "Unknown date unit."
+msgstr ""
+
+#: includes/class-messages.php:63
+msgid "Unknown function."
+msgstr ""
+
+#: includes/class-messages.php:64
+msgid "Unknown operator."
+msgstr ""
+
+#: includes/class-messages.php:65
+msgid "label() needs a field name."
+msgstr ""
+
+#: includes/class-preview.php:109
+msgid "Calculated on save"
+msgstr ""
+
+#. translators: %s: Field.
+#: includes/class-site-check.php:268
+#, php-format
+msgid "%s: circular reference."
+msgstr ""
+
+#. translators: 1: Field, 2: Name, 3: Formula.
+#: includes/class-site-check.php:312
+#, php-format
+msgid "%1$s: unknown name \"%2$s\" in: %3$s"
+msgstr ""
+
+#. translators: 1: Field, 2: Error, 3: Character position, 4: Formula.
+#: includes/class-site-check.php:316
+#, php-format
+msgid "%1$s: %2$s (at character %3$d) in: %4$s"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Details URL, 3: Additional link attributes, 4: Version number.
+#: includes/class-updater.php:137
+#, php-format
+msgid "There is a new version of %1$s available. <a href=\"%2$s\" %3$s>View version %4$s details</a>. <em>Automatic update is unavailable for this plugin.</em>"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Details URL, 3: Additional link attributes, 4: Version number, 5: Update URL, 6: Additional link attributes.
+#: includes/class-updater.php:148
+#, php-format
+msgid "There is a new version of %1$s available. <a href=\"%2$s\" %3$s>View version %4$s details</a> or <a href=\"%5$s\" %6$s>update now</a>."
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: includes/class-updater.php:165
+#, php-format
+msgctxt "plugin"
+msgid "Update %s now"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Details URL, 3: Additional link attributes, 4: Version number 5: URL to Update PHP page.
+#: includes/class-updater.php:177
+#, php-format
+msgid "There is a new version of %1$s available, but it does not work with your version of PHP. <a href=\"%2$s\" %3$s>View version %4$s details</a> or <a href=\"%5$s\">learn more about updating PHP</a>."
+msgstr ""
+
+#: includes/class-updater.php:227
+msgid "View details"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Version number.
+#: includes/class-updater.php:252
+#, php-format
+msgid "View %1$s version %2$s details"
+msgstr ""
+
+#. translators: %d: Number of fields.
+#: includes/cli/class-cli.php:50
+#, php-format
+msgid "%d formula field(s) found."
+msgstr ""
+
+#. translators: %d: Number of problems.
+#: includes/cli/class-cli.php:56
+#, php-format
+msgid "%d formula problem(s)."
+msgstr ""
+
+#. translators: 1: Number of objects, 2: Number of values.
+#: includes/cli/class-cli.php:60
+#, php-format
+msgid "%1$d object(s) compared, %2$d value(s) differ."
+msgstr ""
+
+#: includes/cli/class-cli.php:93
+msgid "Deactivate Calculated Fields for ACF first; it overwrites values while active. Use --dry-run or \"wp wzcf check\" until then."
+msgstr ""
+
+#. translators: 1: Number of objects, 2: Number of values.
+#: includes/cli/class-cli.php:99
+#, php-format
+msgid "%1$d object(s) checked, %2$d value(s) would change."
+msgstr ""
+
+#. translators: 1: Number of objects, 2: Number of values.
+#: includes/cli/class-cli.php:102
+#, php-format
+msgid "%1$d object(s) checked, %2$d value(s) changed."
+msgstr ""
+
+#: includes/cli/class-cli.php:114
+msgid "Advanced Custom Fields 6.4 or newer is not active."
+msgstr ""
+
+#: webberzone-calculated-fields-for-acf.php:136
+msgid "WebberZone Calculated Fields for ACF is standing by while the older Calculated Fields for ACF plugin is active. Run \"Check my site\", then deactivate the older plugin."
+msgstr ""
+
+#: webberzone-calculated-fields-for-acf.php:139
+msgid "WebberZone Calculated Fields for ACF requires Advanced Custom Fields (or ACF PRO) 6.4 or newer to be installed and active."
+msgstr ""

@@ -1,0 +1,7453 @@
+{
+    "now": "2025-12-25 10:30:00",
+    "functions": {
+        "if": {
+            "list": false
+        },
+        "ifs": {
+            "list": false
+        },
+        "switch": {
+            "list": false
+        },
+        "iferror": {
+            "list": false
+        },
+        "coalesce": {
+            "list": false
+        },
+        "choose": {
+            "list": false
+        },
+        "and": {
+            "list": true
+        },
+        "or": {
+            "list": true
+        },
+        "not": {
+            "list": false
+        },
+        "xor": {
+            "list": true
+        },
+        "isblank": {
+            "list": false
+        },
+        "isnumber": {
+            "list": false
+        },
+        "between": {
+            "list": false
+        },
+        "in": {
+            "list": true
+        },
+        "abs": {
+            "list": false
+        },
+        "sign": {
+            "list": false
+        },
+        "sqrt": {
+            "list": false
+        },
+        "cbrt": {
+            "list": false
+        },
+        "exp": {
+            "list": false
+        },
+        "ln": {
+            "list": false
+        },
+        "log": {
+            "list": false
+        },
+        "log10": {
+            "list": false
+        },
+        "log2": {
+            "list": false
+        },
+        "pow": {
+            "list": false
+        },
+        "mod": {
+            "list": false
+        },
+        "int": {
+            "list": false
+        },
+        "trunc": {
+            "list": false
+        },
+        "round": {
+            "list": false
+        },
+        "roundup": {
+            "list": false
+        },
+        "rounddown": {
+            "list": false
+        },
+        "ceil": {
+            "list": false
+        },
+        "floor": {
+            "list": false
+        },
+        "mround": {
+            "list": false
+        },
+        "clamp": {
+            "list": false
+        },
+        "fact": {
+            "list": false
+        },
+        "gcd": {
+            "list": true
+        },
+        "lcm": {
+            "list": true
+        },
+        "hypot": {
+            "list": false
+        },
+        "degrees": {
+            "list": false
+        },
+        "radians": {
+            "list": false
+        },
+        "pi": {
+            "list": false
+        },
+        "e": {
+            "list": false
+        },
+        "sin": {
+            "list": false
+        },
+        "cos": {
+            "list": false
+        },
+        "tan": {
+            "list": false
+        },
+        "cot": {
+            "list": false
+        },
+        "sec": {
+            "list": false
+        },
+        "csc": {
+            "list": false
+        },
+        "asin": {
+            "list": false
+        },
+        "acos": {
+            "list": false
+        },
+        "atan": {
+            "list": false
+        },
+        "atan2": {
+            "list": false
+        },
+        "acot": {
+            "list": false
+        },
+        "asec": {
+            "list": false
+        },
+        "acsc": {
+            "list": false
+        },
+        "sinh": {
+            "list": false
+        },
+        "cosh": {
+            "list": false
+        },
+        "tanh": {
+            "list": false
+        },
+        "asinh": {
+            "list": false
+        },
+        "acosh": {
+            "list": false
+        },
+        "atanh": {
+            "list": false
+        },
+        "sum": {
+            "list": true
+        },
+        "product": {
+            "list": true
+        },
+        "average": {
+            "list": true
+        },
+        "avg": {
+            "list": true
+        },
+        "median": {
+            "list": true
+        },
+        "mode": {
+            "list": true
+        },
+        "min": {
+            "list": true
+        },
+        "max": {
+            "list": true
+        },
+        "count": {
+            "list": true
+        },
+        "counta": {
+            "list": true
+        },
+        "countblank": {
+            "list": true
+        },
+        "countif": {
+            "list": true
+        },
+        "sumif": {
+            "list": true
+        },
+        "averageif": {
+            "list": true
+        },
+        "minif": {
+            "list": true
+        },
+        "maxif": {
+            "list": true
+        },
+        "stdev": {
+            "list": true
+        },
+        "stdevp": {
+            "list": true
+        },
+        "var": {
+            "list": true
+        },
+        "varp": {
+            "list": true
+        },
+        "large": {
+            "list": true
+        },
+        "small": {
+            "list": true
+        },
+        "first": {
+            "list": true
+        },
+        "last": {
+            "list": true
+        },
+        "nth": {
+            "list": true
+        },
+        "join": {
+            "list": true
+        },
+        "unique": {
+            "list": true
+        },
+        "sumproduct": {
+            "list": true
+        },
+        "weighted_average": {
+            "list": true
+        },
+        "row_number": {
+            "list": false
+        },
+        "running_total": {
+            "list": false
+        },
+        "concat": {
+            "list": true
+        },
+        "upper": {
+            "list": false
+        },
+        "lower": {
+            "list": false
+        },
+        "proper": {
+            "list": false
+        },
+        "trim": {
+            "list": false
+        },
+        "left": {
+            "list": false
+        },
+        "right": {
+            "list": false
+        },
+        "mid": {
+            "list": false
+        },
+        "len": {
+            "list": false
+        },
+        "replace": {
+            "list": false
+        },
+        "substitute": {
+            "list": false
+        },
+        "contains": {
+            "list": false
+        },
+        "startswith": {
+            "list": false
+        },
+        "endswith": {
+            "list": false
+        },
+        "find": {
+            "list": false
+        },
+        "repeat": {
+            "list": false
+        },
+        "pad_left": {
+            "list": false
+        },
+        "pad_right": {
+            "list": false
+        },
+        "text": {
+            "list": false
+        },
+        "number_format": {
+            "list": false
+        },
+        "value": {
+            "list": false
+        },
+        "words": {
+            "list": false
+        },
+        "spell_currency": {
+            "list": false
+        },
+        "label": {
+            "list": false
+        },
+        "today": {
+            "list": false
+        },
+        "now": {
+            "list": false
+        },
+        "date": {
+            "list": false
+        },
+        "year": {
+            "list": false
+        },
+        "month": {
+            "list": false
+        },
+        "day": {
+            "list": false
+        },
+        "hour": {
+            "list": false
+        },
+        "minute": {
+            "list": false
+        },
+        "second": {
+            "list": false
+        },
+        "weekday": {
+            "list": false
+        },
+        "weeknum": {
+            "list": false
+        },
+        "quarter": {
+            "list": false
+        },
+        "dayofyear": {
+            "list": false
+        },
+        "date_add": {
+            "list": false
+        },
+        "date_diff": {
+            "list": false
+        },
+        "days": {
+            "list": false
+        },
+        "age": {
+            "list": false
+        },
+        "eomonth": {
+            "list": false
+        },
+        "start_of_month": {
+            "list": false
+        },
+        "networkdays": {
+            "list": false
+        },
+        "workday": {
+            "list": false
+        },
+        "date_format": {
+            "list": false
+        },
+        "is_weekend": {
+            "list": false
+        },
+        "percent": {
+            "list": false
+        },
+        "percent_of": {
+            "list": false
+        },
+        "percent_change": {
+            "list": false
+        },
+        "margin": {
+            "list": false
+        },
+        "markup": {
+            "list": false
+        },
+        "add_tax": {
+            "list": false
+        },
+        "remove_tax": {
+            "list": false
+        },
+        "discount": {
+            "list": false
+        },
+        "pmt": {
+            "list": false
+        },
+        "fv": {
+            "list": false
+        },
+        "pv": {
+            "list": false
+        },
+        "npv": {
+            "list": true
+        }
+    },
+    "data": {
+        "qty": "3",
+        "price": "10",
+        "rate": 2,
+        "factor": 9,
+        "blank": "",
+        "text_value": "abc",
+        "choice": "b",
+        "d": "20250315",
+        "my-field": 4,
+        "2nd": 5,
+        "grp": {
+            "x": 7
+        },
+        "none": [],
+        "rows": [
+            {
+                "a": "2",
+                "b": "3",
+                "price": "10",
+                "zero": 0,
+                "paid": 1,
+                "name": "Ann",
+                "my col": 1
+            },
+            {
+                "a": "4",
+                "b": "5",
+                "price": "20",
+                "zero": 0,
+                "paid": 0,
+                "name": "Bob",
+                "my col": 2
+            }
+        ],
+        "orders": [
+            {
+                "fee": 3,
+                "items": [
+                    {
+                        "q": 1
+                    },
+                    {
+                        "q": 2
+                    }
+                ]
+            },
+            {
+                "fee": 5,
+                "items": [
+                    {
+                        "q": 3
+                    },
+                    {
+                        "q": 4
+                    }
+                ]
+            }
+        ]
+    },
+    "cases": [
+        {
+            "f": "1+2*3",
+            "expected": 7,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "n",
+                    1
+                ],
+                [
+                    "b",
+                    "*",
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "(1+2)*3",
+            "expected": 9,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "b",
+                    "+",
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ],
+                [
+                    "n",
+                    3
+                ]
+            ]
+        },
+        {
+            "f": "10/4",
+            "expected": 2.5,
+            "ast": [
+                "b",
+                "/",
+                [
+                    "n",
+                    10
+                ],
+                [
+                    "n",
+                    4
+                ]
+            ]
+        },
+        {
+            "f": "2^3^2",
+            "expected": 512,
+            "ast": [
+                "b",
+                "^",
+                [
+                    "n",
+                    2
+                ],
+                [
+                    "b",
+                    "^",
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "-2^2",
+            "expected": -4,
+            "ast": [
+                "u",
+                "-",
+                [
+                    "b",
+                    "^",
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "2^-1*3",
+            "expected": 1.5,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "b",
+                    "^",
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ],
+                [
+                    "n",
+                    3
+                ]
+            ]
+        },
+        {
+            "f": "2*-3",
+            "expected": -6,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "n",
+                    2
+                ],
+                [
+                    "u",
+                    "-",
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "10 - -5",
+            "expected": 15,
+            "ast": [
+                "b",
+                "-",
+                [
+                    "n",
+                    10
+                ],
+                [
+                    "u",
+                    "-",
+                    [
+                        "n",
+                        5
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "7%3",
+            "expected": 1,
+            "ast": [
+                "b",
+                "%",
+                [
+                    "n",
+                    7
+                ],
+                [
+                    "n",
+                    3
+                ]
+            ]
+        },
+        {
+            "f": "-7%3",
+            "expected": -1,
+            "ast": [
+                "b",
+                "%",
+                [
+                    "u",
+                    "-",
+                    [
+                        "n",
+                        7
+                    ]
+                ],
+                [
+                    "n",
+                    3
+                ]
+            ]
+        },
+        {
+            "f": "7.9%3.9",
+            "expected": 1,
+            "ast": [
+                "b",
+                "%",
+                [
+                    "n",
+                    7.9
+                ],
+                [
+                    "n",
+                    3.9
+                ]
+            ]
+        },
+        {
+            "f": "1%0",
+            "error": true,
+            "ast": [
+                "b",
+                "%",
+                [
+                    "n",
+                    1
+                ],
+                [
+                    "n",
+                    0
+                ]
+            ]
+        },
+        {
+            "f": "1/0",
+            "error": true,
+            "ast": [
+                "b",
+                "/",
+                [
+                    "n",
+                    1
+                ],
+                [
+                    "n",
+                    0
+                ]
+            ]
+        },
+        {
+            "f": "qty price",
+            "expected": 30,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "r",
+                    [
+                        "qty"
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "2qty",
+            "expected": 6,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "n",
+                    2
+                ],
+                [
+                    "r",
+                    [
+                        "qty"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "2(qty+1)",
+            "expected": 8,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "n",
+                    2
+                ],
+                [
+                    "b",
+                    "+",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "(qty)(price)",
+            "expected": 30,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "r",
+                    [
+                        "qty"
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "1/2qty",
+            "expected": 1.5,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "b",
+                    "/",
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "qty"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "2e3",
+            "error": true,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "n",
+                    2
+                ],
+                [
+                    "r",
+                    [
+                        "e3"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": ".5+1.",
+            "expected": 1.5,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "n",
+                    0.5
+                ],
+                [
+                    "n",
+                    1
+                ]
+            ]
+        },
+        {
+            "f": "qty;",
+            "expected": "3",
+            "ast": [
+                "r",
+                [
+                    "qty"
+                ]
+            ]
+        },
+        {
+            "f": "qty+1 > 3",
+            "expected": 1,
+            "ast": [
+                "b",
+                ">",
+                [
+                    "b",
+                    "+",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ],
+                [
+                    "n",
+                    3
+                ]
+            ]
+        },
+        {
+            "f": "price > qty + 1",
+            "expected": 1,
+            "ast": [
+                "b",
+                ">",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "b",
+                    "+",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "price == 10",
+            "expected": 1,
+            "ast": [
+                "b",
+                "==",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    10
+                ]
+            ]
+        },
+        {
+            "f": "price = 10",
+            "expected": 1,
+            "ast": [
+                "b",
+                "==",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    10
+                ]
+            ]
+        },
+        {
+            "f": "price != 10",
+            "expected": 0,
+            "ast": [
+                "b",
+                "!=",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    10
+                ]
+            ]
+        },
+        {
+            "f": "price <> 9",
+            "expected": 1,
+            "ast": [
+                "b",
+                "!=",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    9
+                ]
+            ]
+        },
+        {
+            "f": "price >= 10",
+            "expected": 1,
+            "ast": [
+                "b",
+                ">=",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    10
+                ]
+            ]
+        },
+        {
+            "f": "price <= 9",
+            "expected": 0,
+            "ast": [
+                "b",
+                "<=",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    9
+                ]
+            ]
+        },
+        {
+            "f": "price < 11",
+            "expected": 1,
+            "ast": [
+                "b",
+                "<",
+                [
+                    "r",
+                    [
+                        "price"
+                    ]
+                ],
+                [
+                    "n",
+                    11
+                ]
+            ]
+        },
+        {
+            "f": "blank + 5",
+            "expected": 5,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "r",
+                    [
+                        "blank"
+                    ]
+                ],
+                [
+                    "n",
+                    5
+                ]
+            ]
+        },
+        {
+            "f": "text_value * 2",
+            "expected": 0,
+            "ast": [
+                "b",
+                "*",
+                [
+                    "r",
+                    [
+                        "text_value"
+                    ]
+                ],
+                [
+                    "n",
+                    2
+                ]
+            ]
+        },
+        {
+            "f": "nope + 1",
+            "error": true,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "r",
+                    [
+                        "nope"
+                    ]
+                ],
+                [
+                    "n",
+                    1
+                ]
+            ]
+        },
+        {
+            "f": "2 $ 2",
+            "error": true,
+            "ast": null
+        },
+        {
+            "f": "(1+2",
+            "error": true,
+            "ast": null
+        },
+        {
+            "f": "1+",
+            "error": true,
+            "ast": null
+        },
+        {
+            "f": "+1",
+            "error": true,
+            "ast": null
+        },
+        {
+            "f": "pi > 3.14159",
+            "expected": 1,
+            "ast": [
+                "b",
+                ">",
+                [
+                    "r",
+                    [
+                        "pi"
+                    ]
+                ],
+                [
+                    "n",
+                    3.14159
+                ]
+            ]
+        },
+        {
+            "f": "e > 2.71828",
+            "expected": 1,
+            "ast": [
+                "b",
+                ">",
+                [
+                    "r",
+                    [
+                        "e"
+                    ]
+                ],
+                [
+                    "n",
+                    2.71828
+                ]
+            ]
+        },
+        {
+            "f": "grp.x + grp_x",
+            "expected": 14,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "r",
+                    [
+                        "grp",
+                        "x"
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "grp_x"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a)",
+            "expected": 6,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "SUM(rows.a * b)",
+            "expected": 26,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "*",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "b"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a * rate)",
+            "expected": 12,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "*",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "rate"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.price*1.5)",
+            "expected": 45,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "*",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "price"
+                            ]
+                        ],
+                        [
+                            "n",
+                            1.5
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum((rows.a + rows.b) * 2)",
+            "expected": 28,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "*",
+                        [
+                            "b",
+                            "+",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "a"
+                                ]
+                            ],
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ]
+                        ],
+                        [
+                            "n",
+                            2
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "average(rows.a)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "average",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "count(rows.a)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "count",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "count(rows)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "count",
+                [
+                    [
+                        "r",
+                        [
+                            "rows"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "min(rows.a)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "min",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "max(rows.a)",
+            "expected": 4,
+            "ast": [
+                "c",
+                "max",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(none.a)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "none",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "average(none.a)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "average",
+                [
+                    [
+                        "r",
+                        [
+                            "none",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "min(none.a)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "min",
+                [
+                    [
+                        "r",
+                        [
+                            "none",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "count(none)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "count",
+                [
+                    [
+                        "r",
+                        [
+                            "none"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.typo)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "typo"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a / rows.zero)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "zero"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a / (rows.b - 3))",
+            "expected": 2,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ],
+                            [
+                                "n",
+                                3
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "average(rows.a / (rows.b - 3))",
+            "expected": 1,
+            "ast": [
+                "c",
+                "average",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ],
+                            [
+                                "n",
+                                3
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "max(rows.a / (rows.b - 3))",
+            "expected": 2,
+            "ast": [
+                "c",
+                "max",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ],
+                            [
+                                "n",
+                                3
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "max((rows.a - 9) / (rows.b - 3))",
+            "expected": -2.5,
+            "ast": [
+                "c",
+                "max",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "a"
+                                ]
+                            ],
+                            [
+                                "n",
+                                9
+                            ]
+                        ],
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ],
+                            [
+                                "n",
+                                3
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "max(rows.a / rows.zero)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "max",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "zero"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "min(rows.a / (rows.b - 3))",
+            "expected": 0,
+            "ast": [
+                "c",
+                "min",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ],
+                            [
+                                "n",
+                                3
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "min((rows.a - 9) / (rows.b - 3))",
+            "expected": 0,
+            "ast": [
+                "c",
+                "min",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "a"
+                                ]
+                            ],
+                            [
+                                "n",
+                                9
+                            ]
+                        ],
+                        [
+                            "b",
+                            "-",
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "b"
+                                ]
+                            ],
+                            [
+                                "n",
+                                3
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a ^ 10000)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "^",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "n",
+                            10000
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "median(rows.a / rows.zero)",
+            "error": true,
+            "ast": [
+                "c",
+                "median",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "zero"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "count(rows.a / rows.zero)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "count",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "zero"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(iferror(rows.a / rows.zero, 0))",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "c",
+                        "iferror",
+                        [
+                            [
+                                "b",
+                                "/",
+                                [
+                                    "r",
+                                    [
+                                        "rows",
+                                        "a"
+                                    ]
+                                ],
+                                [
+                                    "r",
+                                    [
+                                        "rows",
+                                        "zero"
+                                    ]
+                                ]
+                            ],
+                            [
+                                "n",
+                                0
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a, rows.b, 1)",
+            "expected": 15,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "b"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a) / sum(rows.b)",
+            "expected": 0.75,
+            "ast": [
+                "b",
+                "/",
+                [
+                    "c",
+                    "sum",
+                    [
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ]
+                    ]
+                ],
+                [
+                    "c",
+                    "sum",
+                    [
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "b"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.a / sum(rows.a))",
+            "expected": 1,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "c",
+                            "sum",
+                            [
+                                [
+                                    "r",
+                                    [
+                                        "rows",
+                                        "a"
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(orders.items.q)",
+            "expected": 10,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "orders",
+                            "items",
+                            "q"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(orders.items.q * factor)",
+            "expected": 90,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "b",
+                        "*",
+                        [
+                            "r",
+                            [
+                                "orders",
+                                "items",
+                                "q"
+                            ]
+                        ],
+                        [
+                            "r",
+                            [
+                                "factor"
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(orders.fee)",
+            "expected": 8,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "orders",
+                            "fee"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "{my-field} + {2nd}",
+            "expected": 9,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "r",
+                    [
+                        "my-field"
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "2nd"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(rows.{my col})",
+            "expected": 3,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "my col"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "if(qty > 2, \"yes\", \"no\")",
+            "expected": "yes",
+            "ast": [
+                "c",
+                "if",
+                [
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "qty"
+                            ]
+                        ],
+                        [
+                            "n",
+                            2
+                        ]
+                    ],
+                    [
+                        "s",
+                        "yes"
+                    ],
+                    [
+                        "s",
+                        "no"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "if(qty > 5, \"yes\")",
+            "expected": "",
+            "ast": [
+                "c",
+                "if",
+                [
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "qty"
+                            ]
+                        ],
+                        [
+                            "n",
+                            5
+                        ]
+                    ],
+                    [
+                        "s",
+                        "yes"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ifs(qty > 5, \"a\", qty > 2, \"b\", \"c\")",
+            "expected": "b",
+            "ast": [
+                "c",
+                "ifs",
+                [
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "qty"
+                            ]
+                        ],
+                        [
+                            "n",
+                            5
+                        ]
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "qty"
+                            ]
+                        ],
+                        [
+                            "n",
+                            2
+                        ]
+                    ],
+                    [
+                        "s",
+                        "b"
+                    ],
+                    [
+                        "s",
+                        "c"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ifs(qty > 5, \"a\", \"c\")",
+            "expected": "c",
+            "ast": [
+                "c",
+                "ifs",
+                [
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "qty"
+                            ]
+                        ],
+                        [
+                            "n",
+                            5
+                        ]
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "s",
+                        "c"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "switch(qty, 1, \"one\", 3, \"three\", \"other\")",
+            "expected": "three",
+            "ast": [
+                "c",
+                "switch",
+                [
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        "one"
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "s",
+                        "three"
+                    ],
+                    [
+                        "s",
+                        "other"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "switch(qty, 1, \"one\", \"other\")",
+            "expected": "other",
+            "ast": [
+                "c",
+                "switch",
+                [
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        "one"
+                    ],
+                    [
+                        "s",
+                        "other"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "iferror(1/0, 7)",
+            "expected": 7,
+            "ast": [
+                "c",
+                "iferror",
+                [
+                    [
+                        "b",
+                        "/",
+                        [
+                            "n",
+                            1
+                        ],
+                        [
+                            "n",
+                            0
+                        ]
+                    ],
+                    [
+                        "n",
+                        7
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "iferror(qty, 7)",
+            "expected": "3",
+            "ast": [
+                "c",
+                "iferror",
+                [
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        7
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "coalesce(blank, \"\", qty)",
+            "expected": "3",
+            "ast": [
+                "c",
+                "coalesce",
+                [
+                    [
+                        "r",
+                        [
+                            "blank"
+                        ]
+                    ],
+                    [
+                        "s",
+                        ""
+                    ],
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "choose(2, \"a\", \"b\")",
+            "expected": "b",
+            "ast": [
+                "c",
+                "choose",
+                [
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "s",
+                        "b"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "choose(3, \"a\", \"b\")",
+            "error": true,
+            "ast": [
+                "c",
+                "choose",
+                [
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "s",
+                        "b"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "qty > 1 and price > 1",
+            "expected": 1,
+            "ast": [
+                "b",
+                "and",
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ],
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "price"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "qty > 9 or price > 1",
+            "expected": 1,
+            "ast": [
+                "b",
+                "or",
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        9
+                    ]
+                ],
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "price"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "qty > 1 && price > 100",
+            "expected": 0,
+            "ast": [
+                "b",
+                "and",
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ],
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "price"
+                        ]
+                    ],
+                    [
+                        "n",
+                        100
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "qty > 9 || price > 100",
+            "expected": 0,
+            "ast": [
+                "b",
+                "or",
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        9
+                    ]
+                ],
+                [
+                    "b",
+                    ">",
+                    [
+                        "r",
+                        [
+                            "price"
+                        ]
+                    ],
+                    [
+                        "n",
+                        100
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "not qty",
+            "expected": false,
+            "ast": [
+                "u",
+                "not",
+                [
+                    "r",
+                    [
+                        "qty"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "not (qty > 9)",
+            "expected": true,
+            "ast": [
+                "c",
+                "not",
+                [
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "qty"
+                            ]
+                        ],
+                        [
+                            "n",
+                            9
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "and(1, 1, 0)",
+            "expected": false,
+            "ast": [
+                "c",
+                "and",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "or(0, 0, 1)",
+            "expected": true,
+            "ast": [
+                "c",
+                "or",
+                [
+                    [
+                        "n",
+                        0
+                    ],
+                    [
+                        "n",
+                        0
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "xor(1, 1, 1)",
+            "expected": true,
+            "ast": [
+                "c",
+                "xor",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "not(0)",
+            "expected": true,
+            "ast": [
+                "c",
+                "not",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "isblank(blank)",
+            "expected": true,
+            "ast": [
+                "c",
+                "isblank",
+                [
+                    [
+                        "r",
+                        [
+                            "blank"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "isblank(qty)",
+            "expected": false,
+            "ast": [
+                "c",
+                "isblank",
+                [
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "isnumber(\"1.5\")",
+            "expected": true,
+            "ast": [
+                "c",
+                "isnumber",
+                [
+                    [
+                        "s",
+                        "1.5"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "isnumber(\"x\")",
+            "expected": false,
+            "ast": [
+                "c",
+                "isnumber",
+                [
+                    [
+                        "s",
+                        "x"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "between(qty, 1, 3)",
+            "expected": true,
+            "ast": [
+                "c",
+                "between",
+                [
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "in(qty, 1, 2, 3)",
+            "expected": true,
+            "ast": [
+                "c",
+                "in",
+                [
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "in(\"z\", \"a\", \"b\")",
+            "expected": false,
+            "ast": [
+                "c",
+                "in",
+                [
+                    [
+                        "s",
+                        "z"
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "s",
+                        "b"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "true + true",
+            "expected": 2,
+            "ast": [
+                "b",
+                "+",
+                [
+                    "r",
+                    [
+                        "true"
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "true"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "false",
+            "expected": false,
+            "ast": [
+                "r",
+                [
+                    "false"
+                ]
+            ]
+        },
+        {
+            "f": "\"abc\" == \"abc\"",
+            "expected": 1,
+            "ast": [
+                "b",
+                "==",
+                [
+                    "s",
+                    "abc"
+                ],
+                [
+                    "s",
+                    "abc"
+                ]
+            ]
+        },
+        {
+            "f": "\"a\" < \"b\"",
+            "expected": 1,
+            "ast": [
+                "b",
+                "<",
+                [
+                    "s",
+                    "a"
+                ],
+                [
+                    "s",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "f": "\"a\" == 0",
+            "expected": 0,
+            "ast": [
+                "b",
+                "==",
+                [
+                    "s",
+                    "a"
+                ],
+                [
+                    "n",
+                    0
+                ]
+            ]
+        },
+        {
+            "f": "blank == 0",
+            "expected": 1,
+            "ast": [
+                "b",
+                "==",
+                [
+                    "r",
+                    [
+                        "blank"
+                    ]
+                ],
+                [
+                    "n",
+                    0
+                ]
+            ]
+        },
+        {
+            "f": "blank == \"\"",
+            "expected": 1,
+            "ast": [
+                "b",
+                "==",
+                [
+                    "r",
+                    [
+                        "blank"
+                    ]
+                ],
+                [
+                    "s",
+                    ""
+                ]
+            ]
+        },
+        {
+            "f": "abs(-3)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "abs",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            3
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sign(-9)",
+            "expected": -1,
+            "ast": [
+                "c",
+                "sign",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            9
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sqrt(16)",
+            "expected": 4,
+            "ast": [
+                "c",
+                "sqrt",
+                [
+                    [
+                        "n",
+                        16
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sqrt(-1)",
+            "error": true,
+            "ast": [
+                "c",
+                "sqrt",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "cbrt(-27)",
+            "expected": -3,
+            "ast": [
+                "c",
+                "cbrt",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            27
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "exp(0)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "exp",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ln(e)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "ln",
+                [
+                    [
+                        "r",
+                        [
+                            "e"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "log(e)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "log",
+                [
+                    [
+                        "r",
+                        [
+                            "e"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "log(8, 2)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "log",
+                [
+                    [
+                        "n",
+                        8
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "log(8, 1)",
+            "error": true,
+            "ast": [
+                "c",
+                "log",
+                [
+                    [
+                        "n",
+                        8
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "log10(1000)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "log10",
+                [
+                    [
+                        "n",
+                        1000
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "log2(8)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "log2",
+                [
+                    [
+                        "n",
+                        8
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pow(2, 10)",
+            "expected": 1024,
+            "ast": [
+                "c",
+                "pow",
+                [
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        10
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "mod(-7, 3)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "mod",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            7
+                        ]
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "mod(7.5, 2)",
+            "expected": 1.5,
+            "ast": [
+                "c",
+                "mod",
+                [
+                    [
+                        "n",
+                        7.5
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "int(-1.5)",
+            "expected": -2,
+            "ast": [
+                "c",
+                "int",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1.5
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "trunc(-1.57, 1)",
+            "expected": -1.5,
+            "ast": [
+                "c",
+                "trunc",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1.57
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "round(2.675, 2)",
+            "expected": 2.68,
+            "ast": [
+                "c",
+                "round",
+                [
+                    [
+                        "n",
+                        2.675
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "round(-2.5)",
+            "expected": -3,
+            "ast": [
+                "c",
+                "round",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            2.5
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "round(1234, -2)",
+            "expected": 1200,
+            "ast": [
+                "c",
+                "round",
+                [
+                    [
+                        "n",
+                        1234
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            2
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "round(1.005, 2)",
+            "expected": 1.01,
+            "ast": [
+                "c",
+                "round",
+                [
+                    [
+                        "n",
+                        1.005
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "roundup(1.201, 1)",
+            "expected": 1.3,
+            "ast": [
+                "c",
+                "roundup",
+                [
+                    [
+                        "n",
+                        1.201
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "rounddown(1.299, 2)",
+            "expected": 1.29,
+            "ast": [
+                "c",
+                "rounddown",
+                [
+                    [
+                        "n",
+                        1.299
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ceil(1.2)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "ceil",
+                [
+                    [
+                        "n",
+                        1.2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ceil(7, 5)",
+            "expected": 10,
+            "ast": [
+                "c",
+                "ceil",
+                [
+                    [
+                        "n",
+                        7
+                    ],
+                    [
+                        "n",
+                        5
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ceil(0.3, 0.1)",
+            "expected": 0.3,
+            "ast": [
+                "c",
+                "ceil",
+                [
+                    [
+                        "n",
+                        0.3
+                    ],
+                    [
+                        "n",
+                        0.1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "floor(-1.2)",
+            "expected": -2,
+            "ast": [
+                "c",
+                "floor",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1.2
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "floor(7, 5)",
+            "expected": 5,
+            "ast": [
+                "c",
+                "floor",
+                [
+                    [
+                        "n",
+                        7
+                    ],
+                    [
+                        "n",
+                        5
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "mround(17, 5)",
+            "expected": 15,
+            "ast": [
+                "c",
+                "mround",
+                [
+                    [
+                        "n",
+                        17
+                    ],
+                    [
+                        "n",
+                        5
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "clamp(12, 0, 10)",
+            "expected": 10,
+            "ast": [
+                "c",
+                "clamp",
+                [
+                    [
+                        "n",
+                        12
+                    ],
+                    [
+                        "n",
+                        0
+                    ],
+                    [
+                        "n",
+                        10
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "fact(5)",
+            "expected": 120,
+            "ast": [
+                "c",
+                "fact",
+                [
+                    [
+                        "n",
+                        5
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "fact(171)",
+            "error": true,
+            "ast": [
+                "c",
+                "fact",
+                [
+                    [
+                        "n",
+                        171
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "gcd(12, 18)",
+            "expected": 6,
+            "ast": [
+                "c",
+                "gcd",
+                [
+                    [
+                        "n",
+                        12
+                    ],
+                    [
+                        "n",
+                        18
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "lcm(4, 6)",
+            "expected": 12,
+            "ast": [
+                "c",
+                "lcm",
+                [
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        6
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "hypot(3, 4)",
+            "expected": 5,
+            "ast": [
+                "c",
+                "hypot",
+                [
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "n",
+                        4
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "degrees(pi)",
+            "expected": 180,
+            "ast": [
+                "c",
+                "degrees",
+                [
+                    [
+                        "r",
+                        [
+                            "pi"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "radians(180)",
+            "expected": 3.141592653589793,
+            "ast": [
+                "c",
+                "radians",
+                [
+                    [
+                        "n",
+                        180
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pi()",
+            "expected": 3.141592653589793,
+            "ast": [
+                "c",
+                "pi",
+                []
+            ]
+        },
+        {
+            "f": "e()",
+            "expected": 2.718281828459045,
+            "ast": [
+                "c",
+                "e",
+                []
+            ]
+        },
+        {
+            "f": "sin(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sin",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "cos(0)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "cos",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "tan(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "tan",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "cot(1)",
+            "expected": 0.6420926159343306,
+            "ast": [
+                "c",
+                "cot",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sec(0)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "sec",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "csc(1)",
+            "expected": 1.1883951057781212,
+            "ast": [
+                "c",
+                "csc",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "csc(0)",
+            "error": true,
+            "ast": [
+                "c",
+                "csc",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "asin(1)",
+            "expected": 1.5707963267948966,
+            "ast": [
+                "c",
+                "asin",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "arcsin(1)",
+            "expected": 1.5707963267948966,
+            "ast": [
+                "c",
+                "arcsin",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "acos(1)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "acos",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "arccos(1)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "arccos",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "atan(1)",
+            "expected": 0.7853981633974483,
+            "ast": [
+                "c",
+                "atan",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "arctan(1)",
+            "expected": 0.7853981633974483,
+            "ast": [
+                "c",
+                "arctan",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "atan2(1, 1)",
+            "expected": 0.7853981633974483,
+            "ast": [
+                "c",
+                "atan2",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "acot(1)",
+            "expected": 0.7853981633974483,
+            "ast": [
+                "c",
+                "acot",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "asec(1)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "asec",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "acsc(1)",
+            "expected": 1.5707963267948966,
+            "ast": [
+                "c",
+                "acsc",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sinh(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sinh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "cosh(0)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "cosh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "tanh(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "tanh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "asinh(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "asinh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "arcsinh(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "arcsinh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "acosh(1)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "acosh",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "arccosh(1)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "arccosh",
+                [
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "atanh(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "atanh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "arctanh(0)",
+            "expected": 0,
+            "ast": [
+                "c",
+                "arctanh",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "ABS(-1)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "abs",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(1, 2, 3)",
+            "expected": 6,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum()",
+            "expected": 0,
+            "ast": [
+                "c",
+                "sum",
+                []
+            ]
+        },
+        {
+            "f": "product(2, 3, 4)",
+            "expected": 24,
+            "ast": [
+                "c",
+                "product",
+                [
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "n",
+                        4
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "average(1, 2, 6)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "average",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        6
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "avg(2, 4)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "avg",
+                [
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        4
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "median(5, 1, 3)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "median",
+                [
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "median(4, 1, 2, 3)",
+            "expected": 2.5,
+            "ast": [
+                "c",
+                "median",
+                [
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "mode(1, 2, 2, 3)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "mode",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "min(5, 2, 9)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "min",
+                [
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        9
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "max(5, 2, 9)",
+            "expected": 9,
+            "ast": [
+                "c",
+                "max",
+                [
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        9
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "count(1, \"\", \"a\")",
+            "expected": 3,
+            "ast": [
+                "c",
+                "count",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        ""
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "counta(1, \"\", \"a\")",
+            "expected": 2,
+            "ast": [
+                "c",
+                "counta",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        ""
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "countblank(1, \"\", \"a\")",
+            "expected": 1,
+            "ast": [
+                "c",
+                "countblank",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        ""
+                    ],
+                    [
+                        "s",
+                        "a"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "countif(rows.a > 2)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "countif",
+                [
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "n",
+                            2
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sumif(rows.a, rows.paid)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "sumif",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "paid"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "averageif(rows.a, rows.a > 0)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "averageif",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "n",
+                            0
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "minif(rows.a, rows.a > 2)",
+            "expected": 4,
+            "ast": [
+                "c",
+                "minif",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "b",
+                        ">",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "n",
+                            2
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "maxif(rows.a, rows.a < 3)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "maxif",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "b",
+                        "<",
+                        [
+                            "r",
+                            [
+                                "rows",
+                                "a"
+                            ]
+                        ],
+                        [
+                            "n",
+                            3
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "stdev(2, 4, 4, 4, 5, 5, 7, 9)",
+            "expected": 2.138089935299395,
+            "ast": [
+                "c",
+                "stdev",
+                [
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        7
+                    ],
+                    [
+                        "n",
+                        9
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "stdevp(2, 4, 4, 4, 5, 5, 7, 9)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "stdevp",
+                [
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        4
+                    ],
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        5
+                    ],
+                    [
+                        "n",
+                        7
+                    ],
+                    [
+                        "n",
+                        9
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "var(1, 2, 3, 4)",
+            "expected": 1.6666666666666667,
+            "ast": [
+                "c",
+                "var",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "n",
+                        4
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "varp(1, 2, 3, 4)",
+            "expected": 1.25,
+            "ast": [
+                "c",
+                "varp",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "n",
+                        4
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "large(rows.a, 1)",
+            "expected": 4,
+            "ast": [
+                "c",
+                "large",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "small(rows.a, 1)",
+            "expected": 2,
+            "ast": [
+                "c",
+                "small",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "large(rows.a, 3)",
+            "error": true,
+            "ast": [
+                "c",
+                "large",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "first(rows.name)",
+            "expected": "Ann",
+            "ast": [
+                "c",
+                "first",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "name"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "last(rows.name)",
+            "expected": "Bob",
+            "ast": [
+                "c",
+                "last",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "name"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "nth(rows.name, 2)",
+            "expected": "Bob",
+            "ast": [
+                "c",
+                "nth",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "name"
+                        ]
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "join(rows.name)",
+            "expected": "Ann, Bob",
+            "ast": [
+                "c",
+                "join",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "name"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "join(rows.name, \" & \")",
+            "expected": "Ann & Bob",
+            "ast": [
+                "c",
+                "join",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "name"
+                        ]
+                    ],
+                    [
+                        "s",
+                        " & "
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "join(unique(rows.a, rows.a), \"-\")",
+            "expected": "2-4",
+            "ast": [
+                "c",
+                "join",
+                [
+                    [
+                        "c",
+                        "unique",
+                        [
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "a"
+                                ]
+                            ],
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "a"
+                                ]
+                            ]
+                        ]
+                    ],
+                    [
+                        "s",
+                        "-"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "unique(1, 1)",
+            "expected": [
+                1
+            ],
+            "ast": [
+                "c",
+                "unique",
+                [
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sumproduct(rows.a, rows.b)",
+            "expected": 26,
+            "ast": [
+                "c",
+                "sumproduct",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "b"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "weighted_average(rows.a, rows.b)",
+            "expected": 3.25,
+            "ast": [
+                "c",
+                "weighted_average",
+                [
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ],
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "b"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(if(rows.a > 2, rows.a, 0))",
+            "expected": 4,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "c",
+                        "if",
+                        [
+                            [
+                                "b",
+                                ">",
+                                [
+                                    "r",
+                                    [
+                                        "rows",
+                                        "a"
+                                    ]
+                                ],
+                                [
+                                    "n",
+                                    2
+                                ]
+                            ],
+                            [
+                                "r",
+                                [
+                                    "rows",
+                                    "a"
+                                ]
+                            ],
+                            [
+                                "n",
+                                0
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "sum(round(rows.a / 3, 1))",
+            "expected": 2,
+            "ast": [
+                "c",
+                "sum",
+                [
+                    [
+                        "c",
+                        "round",
+                        [
+                            [
+                                "b",
+                                "/",
+                                [
+                                    "r",
+                                    [
+                                        "rows",
+                                        "a"
+                                    ]
+                                ],
+                                [
+                                    "n",
+                                    3
+                                ]
+                            ],
+                            [
+                                "n",
+                                1
+                            ]
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "concat(\"a\", 1, rows.name)",
+            "expected": "a1AnnBob",
+            "ast": [
+                "c",
+                "concat",
+                [
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "name"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "\"a\" & qty & \"b\"",
+            "expected": "a3b",
+            "ast": [
+                "b",
+                "&",
+                [
+                    "b",
+                    "&",
+                    [
+                        "s",
+                        "a"
+                    ],
+                    [
+                        "r",
+                        [
+                            "qty"
+                        ]
+                    ]
+                ],
+                [
+                    "s",
+                    "b"
+                ]
+            ]
+        },
+        {
+            "f": "0.1+0.2 & \"\"",
+            "expected": "0.3",
+            "ast": [
+                "b",
+                "&",
+                [
+                    "b",
+                    "+",
+                    [
+                        "n",
+                        0.1
+                    ],
+                    [
+                        "n",
+                        0.2
+                    ]
+                ],
+                [
+                    "s",
+                    ""
+                ]
+            ]
+        },
+        {
+            "f": "1/3 & \"\"",
+            "expected": "0.33333333333333",
+            "ast": [
+                "b",
+                "&",
+                [
+                    "b",
+                    "/",
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ],
+                [
+                    "s",
+                    ""
+                ]
+            ]
+        },
+        {
+            "f": "10^15 & \"\"",
+            "expected": "1000000000000000",
+            "ast": [
+                "b",
+                "&",
+                [
+                    "b",
+                    "^",
+                    [
+                        "n",
+                        10
+                    ],
+                    [
+                        "n",
+                        15
+                    ]
+                ],
+                [
+                    "s",
+                    ""
+                ]
+            ]
+        },
+        {
+            "f": "1.5/10^10 & \"\"",
+            "expected": "1.5E-10",
+            "ast": [
+                "b",
+                "&",
+                [
+                    "b",
+                    "/",
+                    [
+                        "n",
+                        1.5
+                    ],
+                    [
+                        "b",
+                        "^",
+                        [
+                            "n",
+                            10
+                        ],
+                        [
+                            "n",
+                            10
+                        ]
+                    ]
+                ],
+                [
+                    "s",
+                    ""
+                ]
+            ]
+        },
+        {
+            "f": "upper(\"abc\")",
+            "expected": "ABC",
+            "ast": [
+                "c",
+                "upper",
+                [
+                    [
+                        "s",
+                        "abc"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "lower(\"ABC\")",
+            "expected": "abc",
+            "ast": [
+                "c",
+                "lower",
+                [
+                    [
+                        "s",
+                        "ABC"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "proper(\"hello o'neil smith-jones\")",
+            "expected": "Hello O'neil Smith-Jones",
+            "ast": [
+                "c",
+                "proper",
+                [
+                    [
+                        "s",
+                        "hello o'neil smith-jones"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "trim(\"  a b  \")",
+            "expected": "a b",
+            "ast": [
+                "c",
+                "trim",
+                [
+                    [
+                        "s",
+                        "  a b  "
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "left(\"hello\", 2)",
+            "expected": "he",
+            "ast": [
+                "c",
+                "left",
+                [
+                    [
+                        "s",
+                        "hello"
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "left(\"hello\")",
+            "expected": "h",
+            "ast": [
+                "c",
+                "left",
+                [
+                    [
+                        "s",
+                        "hello"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "right(\"hello\", 3)",
+            "expected": "llo",
+            "ast": [
+                "c",
+                "right",
+                [
+                    [
+                        "s",
+                        "hello"
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "right(\"hello\", 0)",
+            "expected": "",
+            "ast": [
+                "c",
+                "right",
+                [
+                    [
+                        "s",
+                        "hello"
+                    ],
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "mid(\"hello\", 2, 3)",
+            "expected": "ell",
+            "ast": [
+                "c",
+                "mid",
+                [
+                    [
+                        "s",
+                        "hello"
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "len(\"héllo\")",
+            "expected": 5,
+            "ast": [
+                "c",
+                "len",
+                [
+                    [
+                        "s",
+                        "héllo"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "replace(\"hello\", 2, 3, \"ipp\")",
+            "expected": "hippo",
+            "ast": [
+                "c",
+                "replace",
+                [
+                    [
+                        "s",
+                        "hello"
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "s",
+                        "ipp"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "substitute(\"a-b-c\", \"-\", \"+\")",
+            "expected": "a+b+c",
+            "ast": [
+                "c",
+                "substitute",
+                [
+                    [
+                        "s",
+                        "a-b-c"
+                    ],
+                    [
+                        "s",
+                        "-"
+                    ],
+                    [
+                        "s",
+                        "+"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "substitute(\"a-b-c\", \"-\", \"+\", 2)",
+            "expected": "a-b+c",
+            "ast": [
+                "c",
+                "substitute",
+                [
+                    [
+                        "s",
+                        "a-b-c"
+                    ],
+                    [
+                        "s",
+                        "-"
+                    ],
+                    [
+                        "s",
+                        "+"
+                    ],
+                    [
+                        "n",
+                        2
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "contains(\"Hello\", \"ELL\")",
+            "expected": true,
+            "ast": [
+                "c",
+                "contains",
+                [
+                    [
+                        "s",
+                        "Hello"
+                    ],
+                    [
+                        "s",
+                        "ELL"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "startswith(\"Hello\", \"he\")",
+            "expected": true,
+            "ast": [
+                "c",
+                "startswith",
+                [
+                    [
+                        "s",
+                        "Hello"
+                    ],
+                    [
+                        "s",
+                        "he"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "endswith(\"Hello\", \"LO\")",
+            "expected": true,
+            "ast": [
+                "c",
+                "endswith",
+                [
+                    [
+                        "s",
+                        "Hello"
+                    ],
+                    [
+                        "s",
+                        "LO"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "find(\"l\", \"hello\")",
+            "expected": 3,
+            "ast": [
+                "c",
+                "find",
+                [
+                    [
+                        "s",
+                        "l"
+                    ],
+                    [
+                        "s",
+                        "hello"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "find(\"l\", \"hello\", 4)",
+            "expected": 4,
+            "ast": [
+                "c",
+                "find",
+                [
+                    [
+                        "s",
+                        "l"
+                    ],
+                    [
+                        "s",
+                        "hello"
+                    ],
+                    [
+                        "n",
+                        4
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "find(\"z\", \"hello\")",
+            "expected": 0,
+            "ast": [
+                "c",
+                "find",
+                [
+                    [
+                        "s",
+                        "z"
+                    ],
+                    [
+                        "s",
+                        "hello"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "repeat(\"ab\", 3)",
+            "expected": "ababab",
+            "ast": [
+                "c",
+                "repeat",
+                [
+                    [
+                        "s",
+                        "ab"
+                    ],
+                    [
+                        "n",
+                        3
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "repeat(\"ab\", 1000000)",
+            "error": true,
+            "ast": [
+                "c",
+                "repeat",
+                [
+                    [
+                        "s",
+                        "ab"
+                    ],
+                    [
+                        "n",
+                        1000000
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pad_left(\"7\", 3, \"0\")",
+            "expected": "007",
+            "ast": [
+                "c",
+                "pad_left",
+                [
+                    [
+                        "s",
+                        "7"
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "s",
+                        "0"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pad_right(\"7\", 3, \"*\")",
+            "expected": "7**",
+            "ast": [
+                "c",
+                "pad_right",
+                [
+                    [
+                        "s",
+                        "7"
+                    ],
+                    [
+                        "n",
+                        3
+                    ],
+                    [
+                        "s",
+                        "*"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "text(1234.5, \"#,##0.00\")",
+            "expected": "1,234.50",
+            "ast": [
+                "c",
+                "text",
+                [
+                    [
+                        "n",
+                        1234.5
+                    ],
+                    [
+                        "s",
+                        "#,##0.00"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "text(0.256, \"0.0%\")",
+            "expected": "25.6%",
+            "ast": [
+                "c",
+                "text",
+                [
+                    [
+                        "n",
+                        0.256
+                    ],
+                    [
+                        "s",
+                        "0.0%"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "text(7, \"00000\")",
+            "expected": "00007",
+            "ast": [
+                "c",
+                "text",
+                [
+                    [
+                        "n",
+                        7
+                    ],
+                    [
+                        "s",
+                        "00000"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "text(-3.5, \"$0.00\")",
+            "expected": "-$3.50",
+            "ast": [
+                "c",
+                "text",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            3.5
+                        ]
+                    ],
+                    [
+                        "s",
+                        "$0.00"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "text(5.1, \"0.##\")",
+            "expected": "5.1",
+            "ast": [
+                "c",
+                "text",
+                [
+                    [
+                        "n",
+                        5.1
+                    ],
+                    [
+                        "s",
+                        "0.##"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "number_format(1234567.891)",
+            "expected": "1,234,567.89",
+            "ast": [
+                "c",
+                "number_format",
+                [
+                    [
+                        "n",
+                        1234567.891
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "number_format(1234567.891, 1, \",\", \".\")",
+            "expected": "1.234.567,9",
+            "ast": [
+                "c",
+                "number_format",
+                [
+                    [
+                        "n",
+                        1234567.891
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        ","
+                    ],
+                    [
+                        "s",
+                        "."
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "value(\"$1,234.50\")",
+            "expected": 1234.5,
+            "ast": [
+                "c",
+                "value",
+                [
+                    [
+                        "s",
+                        "$1,234.50"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "value(\"12%\")",
+            "expected": 0.12,
+            "ast": [
+                "c",
+                "value",
+                [
+                    [
+                        "s",
+                        "12%"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "words(0)",
+            "expected": "zero",
+            "ast": [
+                "c",
+                "words",
+                [
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "words(1234.56)",
+            "expected": "one thousand two hundred thirty-four and 56/100",
+            "ast": [
+                "c",
+                "words",
+                [
+                    [
+                        "n",
+                        1234.56
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "words(-1000001)",
+            "expected": "minus one million one",
+            "ast": [
+                "c",
+                "words",
+                [
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1000001
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "spell_currency(1.01, \"Dollar\", \"Cent\")",
+            "expected": "one Dollar and one Cent",
+            "ast": [
+                "c",
+                "spell_currency",
+                [
+                    [
+                        "n",
+                        1.01
+                    ],
+                    [
+                        "s",
+                        "Dollar"
+                    ],
+                    [
+                        "s",
+                        "Cent"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "spell_currency(2.5, \"Rupee\", \"Paisa\", \"Rupees\", \"Paise\")",
+            "expected": "two Rupees and fifty Paise",
+            "ast": [
+                "c",
+                "spell_currency",
+                [
+                    [
+                        "n",
+                        2.5
+                    ],
+                    [
+                        "s",
+                        "Rupee"
+                    ],
+                    [
+                        "s",
+                        "Paisa"
+                    ],
+                    [
+                        "s",
+                        "Rupees"
+                    ],
+                    [
+                        "s",
+                        "Paise"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "label(choice)",
+            "expected": "b",
+            "ast": [
+                "c",
+                "label",
+                [
+                    [
+                        "r",
+                        [
+                            "choice"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "today()",
+            "expected": "2025-12-25",
+            "ast": [
+                "c",
+                "today",
+                []
+            ]
+        },
+        {
+            "f": "now()",
+            "expected": "2025-12-25 10:30:00",
+            "ast": [
+                "c",
+                "now",
+                []
+            ]
+        },
+        {
+            "f": "date(2025, 13, 1)",
+            "expected": "2026-01-01",
+            "ast": [
+                "c",
+                "date",
+                [
+                    [
+                        "n",
+                        2025
+                    ],
+                    [
+                        "n",
+                        13
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "year(d)",
+            "expected": 2025,
+            "ast": [
+                "c",
+                "year",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "month(d)",
+            "expected": 3,
+            "ast": [
+                "c",
+                "month",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "day(d)",
+            "expected": 15,
+            "ast": [
+                "c",
+                "day",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "hour(\"2025-01-01 13:45:30\")",
+            "expected": 13,
+            "ast": [
+                "c",
+                "hour",
+                [
+                    [
+                        "s",
+                        "2025-01-01 13:45:30"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "minute(\"13:45:30\")",
+            "expected": 45,
+            "ast": [
+                "c",
+                "minute",
+                [
+                    [
+                        "s",
+                        "13:45:30"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "second(\"13:45:30\")",
+            "expected": 30,
+            "ast": [
+                "c",
+                "second",
+                [
+                    [
+                        "s",
+                        "13:45:30"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "weekday(d)",
+            "expected": 6,
+            "ast": [
+                "c",
+                "weekday",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "weeknum(d)",
+            "expected": 11,
+            "ast": [
+                "c",
+                "weeknum",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "quarter(d)",
+            "expected": 1,
+            "ast": [
+                "c",
+                "quarter",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "dayofyear(d)",
+            "expected": 74,
+            "ast": [
+                "c",
+                "dayofyear",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_add(d, 1)",
+            "expected": "2025-03-16",
+            "ast": [
+                "c",
+                "date_add",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_add(d, 2, \"weeks\")",
+            "expected": "2025-03-29",
+            "ast": [
+                "c",
+                "date_add",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "n",
+                        2
+                    ],
+                    [
+                        "s",
+                        "weeks"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_add(\"2025-01-31\", 1, \"month\")",
+            "expected": "2025-02-28",
+            "ast": [
+                "c",
+                "date_add",
+                [
+                    [
+                        "s",
+                        "2025-01-31"
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        "month"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_add(\"2024-02-29\", 1, \"years\")",
+            "expected": "2025-02-28",
+            "ast": [
+                "c",
+                "date_add",
+                [
+                    [
+                        "s",
+                        "2024-02-29"
+                    ],
+                    [
+                        "n",
+                        1
+                    ],
+                    [
+                        "s",
+                        "years"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_add(d, 90, \"minutes\")",
+            "expected": "2025-03-15 01:30:00",
+            "ast": [
+                "c",
+                "date_add",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "n",
+                        90
+                    ],
+                    [
+                        "s",
+                        "minutes"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_diff(d, \"20250320\")",
+            "expected": 5,
+            "ast": [
+                "c",
+                "date_diff",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "s",
+                        "20250320"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_diff(\"20250101\", \"20251225\", \"months\")",
+            "expected": 11,
+            "ast": [
+                "c",
+                "date_diff",
+                [
+                    [
+                        "s",
+                        "20250101"
+                    ],
+                    [
+                        "s",
+                        "20251225"
+                    ],
+                    [
+                        "s",
+                        "months"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_diff(\"20251225\", \"20250101\", \"months\")",
+            "expected": -11,
+            "ast": [
+                "c",
+                "date_diff",
+                [
+                    [
+                        "s",
+                        "20251225"
+                    ],
+                    [
+                        "s",
+                        "20250101"
+                    ],
+                    [
+                        "s",
+                        "months"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_diff(\"20200101\", \"20251225\", \"years\")",
+            "expected": 5,
+            "ast": [
+                "c",
+                "date_diff",
+                [
+                    [
+                        "s",
+                        "20200101"
+                    ],
+                    [
+                        "s",
+                        "20251225"
+                    ],
+                    [
+                        "s",
+                        "years"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "days(\"20250320\", d)",
+            "expected": 5,
+            "ast": [
+                "c",
+                "days",
+                [
+                    [
+                        "s",
+                        "20250320"
+                    ],
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "age(\"19900101\")",
+            "expected": 35,
+            "ast": [
+                "c",
+                "age",
+                [
+                    [
+                        "s",
+                        "19900101"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "age(\"19901226\", \"20251225\")",
+            "expected": 34,
+            "ast": [
+                "c",
+                "age",
+                [
+                    [
+                        "s",
+                        "19901226"
+                    ],
+                    [
+                        "s",
+                        "20251225"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "eomonth(d)",
+            "expected": "2025-03-31",
+            "ast": [
+                "c",
+                "eomonth",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "eomonth(d, -1)",
+            "expected": "2025-02-28",
+            "ast": [
+                "c",
+                "eomonth",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "start_of_month(d, 1)",
+            "expected": "2025-04-01",
+            "ast": [
+                "c",
+                "start_of_month",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "networkdays(\"20250310\", \"20250316\")",
+            "expected": 5,
+            "ast": [
+                "c",
+                "networkdays",
+                [
+                    [
+                        "s",
+                        "20250310"
+                    ],
+                    [
+                        "s",
+                        "20250316"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "networkdays(\"20250310\", \"20250316\", \"20250311\")",
+            "expected": 4,
+            "ast": [
+                "c",
+                "networkdays",
+                [
+                    [
+                        "s",
+                        "20250310"
+                    ],
+                    [
+                        "s",
+                        "20250316"
+                    ],
+                    [
+                        "s",
+                        "20250311"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "networkdays(\"20250316\", \"20250310\")",
+            "expected": -5,
+            "ast": [
+                "c",
+                "networkdays",
+                [
+                    [
+                        "s",
+                        "20250316"
+                    ],
+                    [
+                        "s",
+                        "20250310"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "workday(\"20250314\", 1)",
+            "expected": "2025-03-17",
+            "ast": [
+                "c",
+                "workday",
+                [
+                    [
+                        "s",
+                        "20250314"
+                    ],
+                    [
+                        "n",
+                        1
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "workday(\"20250317\", -1, \"20250314\")",
+            "expected": "2025-03-13",
+            "ast": [
+                "c",
+                "workday",
+                [
+                    [
+                        "s",
+                        "20250317"
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            1
+                        ]
+                    ],
+                    [
+                        "s",
+                        "20250314"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date_format(d, \"j F Y (l)\")",
+            "expected": "15 March 2025 (Saturday)",
+            "ast": [
+                "c",
+                "date_format",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ],
+                    [
+                        "s",
+                        "j F Y (l)"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "is_weekend(d)",
+            "expected": true,
+            "ast": [
+                "c",
+                "is_weekend",
+                [
+                    [
+                        "r",
+                        [
+                            "d"
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date(2025,1,10) - date(2025,1,1)",
+            "expected": 9,
+            "ast": [
+                "b",
+                "-",
+                [
+                    "c",
+                    "date",
+                    [
+                        [
+                            "n",
+                            2025
+                        ],
+                        [
+                            "n",
+                            1
+                        ],
+                        [
+                            "n",
+                            10
+                        ]
+                    ]
+                ],
+                [
+                    "c",
+                    "date",
+                    [
+                        [
+                            "n",
+                            2025
+                        ],
+                        [
+                            "n",
+                            1
+                        ],
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "date(2025,1,1) + 1",
+            "expected": "2025-01-02",
+            "ast": [
+                "b",
+                "+",
+                [
+                    "c",
+                    "date",
+                    [
+                        [
+                            "n",
+                            2025
+                        ],
+                        [
+                            "n",
+                            1
+                        ],
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ],
+                [
+                    "n",
+                    1
+                ]
+            ]
+        },
+        {
+            "f": "date(2025,1,1) < \"20250102\"",
+            "expected": 1,
+            "ast": [
+                "b",
+                "<",
+                [
+                    "c",
+                    "date",
+                    [
+                        [
+                            "n",
+                            2025
+                        ],
+                        [
+                            "n",
+                            1
+                        ],
+                        [
+                            "n",
+                            1
+                        ]
+                    ]
+                ],
+                [
+                    "s",
+                    "20250102"
+                ]
+            ]
+        },
+        {
+            "f": "year(\"nonsense\")",
+            "error": true,
+            "ast": [
+                "c",
+                "year",
+                [
+                    [
+                        "s",
+                        "nonsense"
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "percent(200, 15)",
+            "expected": 30,
+            "ast": [
+                "c",
+                "percent",
+                [
+                    [
+                        "n",
+                        200
+                    ],
+                    [
+                        "n",
+                        15
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "percent_of(30, 200)",
+            "expected": 15,
+            "ast": [
+                "c",
+                "percent_of",
+                [
+                    [
+                        "n",
+                        30
+                    ],
+                    [
+                        "n",
+                        200
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "percent_change(100, 125)",
+            "expected": 25,
+            "ast": [
+                "c",
+                "percent_change",
+                [
+                    [
+                        "n",
+                        100
+                    ],
+                    [
+                        "n",
+                        125
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "margin(125, 100)",
+            "expected": 20,
+            "ast": [
+                "c",
+                "margin",
+                [
+                    [
+                        "n",
+                        125
+                    ],
+                    [
+                        "n",
+                        100
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "markup(125, 100)",
+            "expected": 25,
+            "ast": [
+                "c",
+                "markup",
+                [
+                    [
+                        "n",
+                        125
+                    ],
+                    [
+                        "n",
+                        100
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "add_tax(100, 18)",
+            "expected": 118,
+            "ast": [
+                "c",
+                "add_tax",
+                [
+                    [
+                        "n",
+                        100
+                    ],
+                    [
+                        "n",
+                        18
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "remove_tax(118, 18)",
+            "expected": 100,
+            "ast": [
+                "c",
+                "remove_tax",
+                [
+                    [
+                        "n",
+                        118
+                    ],
+                    [
+                        "n",
+                        18
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "discount(100, 10)",
+            "expected": 90,
+            "ast": [
+                "c",
+                "discount",
+                [
+                    [
+                        "n",
+                        100
+                    ],
+                    [
+                        "n",
+                        10
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pmt(0.01, 12, 1000)",
+            "expected": -88.84878867834166,
+            "ast": [
+                "c",
+                "pmt",
+                [
+                    [
+                        "n",
+                        0.01
+                    ],
+                    [
+                        "n",
+                        12
+                    ],
+                    [
+                        "n",
+                        1000
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pmt(0, 10, 1000)",
+            "expected": -100,
+            "ast": [
+                "c",
+                "pmt",
+                [
+                    [
+                        "n",
+                        0
+                    ],
+                    [
+                        "n",
+                        10
+                    ],
+                    [
+                        "n",
+                        1000
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "fv(0.01, 12, -100)",
+            "expected": 1268.250301319697,
+            "ast": [
+                "c",
+                "fv",
+                [
+                    [
+                        "n",
+                        0.01
+                    ],
+                    [
+                        "n",
+                        12
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            100
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "fv(0, 10, -100)",
+            "expected": 1000,
+            "ast": [
+                "c",
+                "fv",
+                [
+                    [
+                        "n",
+                        0
+                    ],
+                    [
+                        "n",
+                        10
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            100
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "pv(0.01, 12, -100)",
+            "expected": 1125.50774734846,
+            "ast": [
+                "c",
+                "pv",
+                [
+                    [
+                        "n",
+                        0.01
+                    ],
+                    [
+                        "n",
+                        12
+                    ],
+                    [
+                        "u",
+                        "-",
+                        [
+                            "n",
+                            100
+                        ]
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "npv(0.1, 110, 121)",
+            "expected": 200,
+            "ast": [
+                "c",
+                "npv",
+                [
+                    [
+                        "n",
+                        0.1
+                    ],
+                    [
+                        "n",
+                        110
+                    ],
+                    [
+                        "n",
+                        121
+                    ]
+                ]
+            ]
+        },
+        {
+            "f": "npv(0.1, rows.a)",
+            "expected": 5.123966942148759,
+            "ast": [
+                "c",
+                "npv",
+                [
+                    [
+                        "n",
+                        0.1
+                    ],
+                    [
+                        "r",
+                        [
+                            "rows",
+                            "a"
+                        ]
+                    ]
+                ]
+            ]
+        }
+    ],
+    "trees": [
+        {
+            "data": {
+                "fx": "1.0",
+                "amount": {
+                    "$f": "per_unit * units",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "total": {
+                    "$f": "amount * fx",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "empty": {
+                    "$f": "per_unit * units",
+                    "$t": "number",
+                    "$c": ""
+                },
+                "ratio": {
+                    "$f": "per_unit / units",
+                    "$t": "number",
+                    "$c": "7"
+                },
+                "some": {
+                    "$f": "fx * units",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "fixed": {
+                    "$f": "2 * 3",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "handle": {
+                    "$f": "coalesce(per_unit, 0) * 2",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "isit": {
+                    "$f": "if(isblank(per_unit), 4, 5)",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "quoted": {
+                    "$f": "if(per_unit == \"\", 4, 5)",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "case": {
+                    "$f": "switch(per_unit, \"\", 4, 5)",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "rows": [],
+                "summed": {
+                    "$f": "sum(rows.a)",
+                    "$t": "number",
+                    "$c": "525"
+                },
+                "per_unit": "",
+                "units": ""
+            },
+            "expected": [
+                "525",
+                525,
+                "",
+                "7",
+                0,
+                6,
+                0,
+                4,
+                4,
+                4,
+                0
+            ]
+        },
+        {
+            "data": {
+                "grand": {
+                    "$f": "sum(rows.total)",
+                    "$t": "text"
+                },
+                "rate": 2,
+                "rows": [
+                    {
+                        "a": "2",
+                        "b": "3",
+                        "total": {
+                            "$f": "a*b",
+                            "$t": "number"
+                        },
+                        "running": {
+                            "$f": "running_total(total)",
+                            "$t": "number"
+                        },
+                        "n": {
+                            "$f": "row_number()",
+                            "$t": "number"
+                        },
+                        "share": {
+                            "$f": "total / sum(parent.rows.total)",
+                            "$t": "number"
+                        }
+                    },
+                    {
+                        "a": "4",
+                        "b": "5",
+                        "total": {
+                            "$f": "a*b",
+                            "$t": "number"
+                        },
+                        "running": {
+                            "$f": "running_total(total)",
+                            "$t": "number"
+                        },
+                        "n": {
+                            "$f": "row_number()",
+                            "$t": "number"
+                        },
+                        "share": {
+                            "$f": "total / sum(parent.rows.total)",
+                            "$t": "number"
+                        }
+                    }
+                ],
+                "grp": {
+                    "x": 5,
+                    "y": {
+                        "$f": "x * parent.rate + parent_rate",
+                        "$t": "number"
+                    }
+                },
+                "viag": {
+                    "$f": "grp.y + grp_x",
+                    "$t": "number"
+                },
+                "c1": {
+                    "$f": "c2 + 1",
+                    "$t": "number"
+                },
+                "c2": {
+                    "$f": "c1 + 1",
+                    "$t": "number"
+                },
+                "after": {
+                    "$f": "c1 + 7",
+                    "$t": "number"
+                },
+                "due": {
+                    "$f": "date_add(\"20250101\", rate, \"days\")",
+                    "$t": "date_picker"
+                },
+                "flag": {
+                    "$f": "rate > 1",
+                    "$t": "true_false"
+                },
+                "word": {
+                    "$f": "\"n\" & rate",
+                    "$t": "text"
+                },
+                "fixed": {
+                    "$f": "rate / 3",
+                    "$t": "number",
+                    "$d": 2
+                },
+                "bad": {
+                    "$f": "rate +",
+                    "$t": "date_picker"
+                }
+            },
+            "expected": [
+                26,
+                6,
+                6,
+                1,
+                0.23076923076923078,
+                20,
+                26,
+                2,
+                0.7692307692307693,
+                12,
+                17,
+                0,
+                0,
+                7,
+                "20250103",
+                1,
+                "n2",
+                "0.67",
+                ""
+            ]
+        }
+    ],
+    "asts": {
+        "per_unit * units": [
+            "b",
+            "*",
+            [
+                "r",
+                [
+                    "per_unit"
+                ]
+            ],
+            [
+                "r",
+                [
+                    "units"
+                ]
+            ]
+        ],
+        "amount * fx": [
+            "b",
+            "*",
+            [
+                "r",
+                [
+                    "amount"
+                ]
+            ],
+            [
+                "r",
+                [
+                    "fx"
+                ]
+            ]
+        ],
+        "per_unit / units": [
+            "b",
+            "/",
+            [
+                "r",
+                [
+                    "per_unit"
+                ]
+            ],
+            [
+                "r",
+                [
+                    "units"
+                ]
+            ]
+        ],
+        "fx * units": [
+            "b",
+            "*",
+            [
+                "r",
+                [
+                    "fx"
+                ]
+            ],
+            [
+                "r",
+                [
+                    "units"
+                ]
+            ]
+        ],
+        "2 * 3": [
+            "b",
+            "*",
+            [
+                "n",
+                2
+            ],
+            [
+                "n",
+                3
+            ]
+        ],
+        "coalesce(per_unit, 0) * 2": [
+            "b",
+            "*",
+            [
+                "c",
+                "coalesce",
+                [
+                    [
+                        "r",
+                        [
+                            "per_unit"
+                        ]
+                    ],
+                    [
+                        "n",
+                        0
+                    ]
+                ]
+            ],
+            [
+                "n",
+                2
+            ]
+        ],
+        "if(isblank(per_unit), 4, 5)": [
+            "c",
+            "if",
+            [
+                [
+                    "c",
+                    "isblank",
+                    [
+                        [
+                            "r",
+                            [
+                                "per_unit"
+                            ]
+                        ]
+                    ]
+                ],
+                [
+                    "n",
+                    4
+                ],
+                [
+                    "n",
+                    5
+                ]
+            ]
+        ],
+        "if(per_unit == \"\", 4, 5)": [
+            "c",
+            "if",
+            [
+                [
+                    "b",
+                    "==",
+                    [
+                        "r",
+                        [
+                            "per_unit"
+                        ]
+                    ],
+                    [
+                        "s",
+                        ""
+                    ]
+                ],
+                [
+                    "n",
+                    4
+                ],
+                [
+                    "n",
+                    5
+                ]
+            ]
+        ],
+        "switch(per_unit, \"\", 4, 5)": [
+            "c",
+            "switch",
+            [
+                [
+                    "r",
+                    [
+                        "per_unit"
+                    ]
+                ],
+                [
+                    "s",
+                    ""
+                ],
+                [
+                    "n",
+                    4
+                ],
+                [
+                    "n",
+                    5
+                ]
+            ]
+        ],
+        "sum(rows.a)": [
+            "c",
+            "sum",
+            [
+                [
+                    "r",
+                    [
+                        "rows",
+                        "a"
+                    ]
+                ]
+            ]
+        ],
+        "sum(rows.total)": [
+            "c",
+            "sum",
+            [
+                [
+                    "r",
+                    [
+                        "rows",
+                        "total"
+                    ]
+                ]
+            ]
+        ],
+        "a*b": [
+            "b",
+            "*",
+            [
+                "r",
+                [
+                    "a"
+                ]
+            ],
+            [
+                "r",
+                [
+                    "b"
+                ]
+            ]
+        ],
+        "running_total(total)": [
+            "c",
+            "running_total",
+            [
+                [
+                    "r",
+                    [
+                        "total"
+                    ]
+                ]
+            ]
+        ],
+        "row_number()": [
+            "c",
+            "row_number",
+            []
+        ],
+        "total / sum(parent.rows.total)": [
+            "b",
+            "/",
+            [
+                "r",
+                [
+                    "total"
+                ]
+            ],
+            [
+                "c",
+                "sum",
+                [
+                    [
+                        "r",
+                        [
+                            "parent",
+                            "rows",
+                            "total"
+                        ]
+                    ]
+                ]
+            ]
+        ],
+        "x * parent.rate + parent_rate": [
+            "b",
+            "+",
+            [
+                "b",
+                "*",
+                [
+                    "r",
+                    [
+                        "x"
+                    ]
+                ],
+                [
+                    "r",
+                    [
+                        "parent",
+                        "rate"
+                    ]
+                ]
+            ],
+            [
+                "r",
+                [
+                    "parent_rate"
+                ]
+            ]
+        ],
+        "grp.y + grp_x": [
+            "b",
+            "+",
+            [
+                "r",
+                [
+                    "grp",
+                    "y"
+                ]
+            ],
+            [
+                "r",
+                [
+                    "grp_x"
+                ]
+            ]
+        ],
+        "c2 + 1": [
+            "b",
+            "+",
+            [
+                "r",
+                [
+                    "c2"
+                ]
+            ],
+            [
+                "n",
+                1
+            ]
+        ],
+        "c1 + 1": [
+            "b",
+            "+",
+            [
+                "r",
+                [
+                    "c1"
+                ]
+            ],
+            [
+                "n",
+                1
+            ]
+        ],
+        "c1 + 7": [
+            "b",
+            "+",
+            [
+                "r",
+                [
+                    "c1"
+                ]
+            ],
+            [
+                "n",
+                7
+            ]
+        ],
+        "date_add(\"20250101\", rate, \"days\")": [
+            "c",
+            "date_add",
+            [
+                [
+                    "s",
+                    "20250101"
+                ],
+                [
+                    "r",
+                    [
+                        "rate"
+                    ]
+                ],
+                [
+                    "s",
+                    "days"
+                ]
+            ]
+        ],
+        "rate > 1": [
+            "b",
+            ">",
+            [
+                "r",
+                [
+                    "rate"
+                ]
+            ],
+            [
+                "n",
+                1
+            ]
+        ],
+        "\"n\" & rate": [
+            "b",
+            "&",
+            [
+                "s",
+                "n"
+            ],
+            [
+                "r",
+                [
+                    "rate"
+                ]
+            ]
+        ],
+        "rate / 3": [
+            "b",
+            "/",
+            [
+                "r",
+                [
+                    "rate"
+                ]
+            ],
+            [
+                "n",
+                3
+            ]
+        ],
+        "rate +": null
+    }
+}
