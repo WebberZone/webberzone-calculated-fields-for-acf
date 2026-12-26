@@ -36,7 +36,7 @@ permalink: /
   </div>
 
   <img class="screenshot" src="{{ '/site-assets/img/screenshot-formula-field.png' | relative_url }}" alt="Quantity 3, price 24.5 and tax 13 percent, with the read-only Total field calculated as 83.06" width="912" height="140">
-  <p style="color:var(--wz-warm-grey); max-width:64ch;">The Total field uses <code>round(quantity * price * (1 + tax / 100), 2)</code>.</p>
+  <p style="color:var(--wz-warm-grey); text-align:center; margin-top:16px;">The Total field uses <code>round(quantity * price * (1 + tax / 100), 2)</code>.</p>
 </div>
 
 <div class="home-section" style="padding-top:0;">
