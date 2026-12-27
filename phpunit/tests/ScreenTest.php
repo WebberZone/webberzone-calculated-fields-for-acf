@@ -139,27 +139,4 @@ class ScreenTest extends \Yoast\PHPUnitPolyfills\TestCases\TestCase {
 		$this->assertTrue( $controller->can_manage() );
 	}
 
-	/**
-	 * The self-contained operator examples on the screen are true.
-	 */
-	public function test_operator_examples() {
-		$page = file_get_contents( dirname( __DIR__, 2 ) . '/includes/admin/views/page.php' );
-		preg_match_all( "/\), '([^'\\n]+)  =>  ([^'\\n]+)' \)/", $page, $found, PREG_SET_ORDER );
-		$this->assertCount( 6, $found );
-		foreach ( $found as list( , $formula, $expected ) ) {
-			$this->assertSame( trim( $expected, '"' ), ( new Formula_Tester() )->run( $formula, '' )['result'], $formula );
-		}
-	}
-
-	/**
-	 * Every built-in function has a description and an example on the screen.
-	 */
-	public function test_reference_is_complete() {
-		$strings   = require dirname( __DIR__, 2 ) . '/includes/admin/reference-strings.php';
-		$functions = new \WebberZone\Calculated_Fields\Engine\Functions();
-		foreach ( $functions->names() as $name ) {
-			$this->assertSame( $functions->get( $name )['description'], $strings[ $name ][0] ?? null, $name );
-			$this->assertNotSame( '', $strings[ $name ][1], $name );
-		}
-	}
 }

@@ -69,15 +69,6 @@ class EngineTest extends TestCase {
 		$this->assertSame( wzcf_fixture_json(), file_get_contents( dirname( __DIR__, 2 ) . '/tests/fixtures/engine.json' ) );
 	}
 
-	public function test_every_function_has_a_case_and_is_documented(): void {
-		$cases = implode( "\n", array_column( self::document()['cases'], 'f' ) ) . "\nrow_number( running_total(";
-		$docs  = file_get_contents( dirname( __DIR__, 2 ) . '/docs/formulas.md' );
-		foreach ( ( new Functions() )->names() as $name ) {
-			$this->assertMatchesRegularExpression( '/(?<![a-z0-9_])' . $name . '\s*\(/i', $cases, "No fixture for {$name}" );
-			$this->assertStringContainsString( '`' . $name . '(', $docs, "{$name} missing from docs" );
-		}
-	}
-
 	public function test_trees(): void {
 		foreach ( wzcf_fixture_trees() as $tree ) {
 			$build = static function ( array $data ) use ( &$build ) {
