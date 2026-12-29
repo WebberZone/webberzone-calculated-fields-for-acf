@@ -4,7 +4,7 @@ Tags: acf, calculated fields, formula, repeater, custom fields
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -101,13 +101,25 @@ Field settings and stored values are left alone.
 
 == Changelog ==
 
+= 1.0.1 =
+
+Release date: 29 December 2026
+
+**Fixed**
+
+* Relationship fields, date pickers, and other ACF controls failed to initialize on some edit screens.
+
 = 1.0.0 =
 
 Release date: 26 December 2026
 
 * Feature: First release.
 
+= Earlier versions =
+
+For the changelog of earlier versions, please refer to the [releases page on GitHub](https://github.com/WebberZone/webberzone-calculated-fields-for-acf/releases).
+
 == Upgrade Notice ==
 
-= 1.0.0 =
-First release.
+= 1.0.1 =
+Fixes a JavaScript error that could prevent ACF form controls from loading. Update recommended.

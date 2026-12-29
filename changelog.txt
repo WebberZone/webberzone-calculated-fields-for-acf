@@ -1,5 +1,13 @@
 == Changelog ==
 
+= 1.0.1 =
+
+Release date: 29 December 2026
+
+**Fixed**
+
+* Relationship fields, date pickers, and other ACF controls failed to initialize on some edit screens.
+
 = 1.0.0 =
 
 Release date: 26 December 2026

@@ -95,5 +95,24 @@ check( 'number formatting matches PHP', () => {
 	}
 } );
 
+// ACF's initial ready action has no scope. A thrown callback stops all later field initialization.
+check( 'ACF ready initializes read-only fields without an element', () => {
+	const actions = {};
+	const document = {};
+	const locked = [];
+	const scope = ( root ) => ( {
+		find() { return this; },
+		addBack() { return this; },
+		prop( key, value ) { assert.strictEqual( key, 'readOnly' ); assert.strictEqual( value, true ); locked.push( root ); },
+		on() { return this; },
+	} );
+	const window = { jQuery: scope, acf: { addAction( name, callback ) { ( actions[ name ] ??= [] ).push( callback ); } } };
+	require( 'vm' ).runInNewContext( fs.readFileSync( path.join( __dirname, '../../assets/js/editor-preview.js' ), 'utf8' ), { window, document, setTimeout() {} } );
+	actions.ready.forEach( ( callback ) => callback() );
+	const appended = {};
+	actions.append.forEach( ( callback ) => callback( scope( appended ) ) );
+	assert.deepStrictEqual( locked, [ document, appended ] );
+} );
+
 console.log( `${ ran - failures }/${ ran } JavaScript checks passed` );
 process.exit( failures ? 1 : 0 );
