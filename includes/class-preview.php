@@ -97,7 +97,7 @@ class Preview {
 	 */
 	public function enqueue(): void {
 		wp_enqueue_script( 'wzcf-engine', WZCF_PLUGIN_URL . 'assets/js/engine.js', array(), WZCF_VERSION, true );
-		wp_enqueue_script( 'wzcf-preview', WZCF_PLUGIN_URL . 'assets/js/preview.js', array( 'wzcf-engine', 'jquery', 'acf-input' ), WZCF_VERSION, true );
+		wp_enqueue_script( 'wzcf-preview', WZCF_PLUGIN_URL . 'assets/js/editor-preview.js', array( 'wzcf-engine', 'jquery', 'acf-input' ), WZCF_VERSION, true );
 		wp_enqueue_style( 'wzcf', WZCF_PLUGIN_URL . 'assets/css/wzcf.css', array(), WZCF_VERSION );
 		wp_localize_script(
 			'wzcf-preview',

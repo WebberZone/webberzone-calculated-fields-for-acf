@@ -241,6 +241,8 @@
 
 	// ACF renders the attribute on text-like inputs; cover the rest.
 	function lock( $el ) {
+		// ACF's ready action has no element; append provides a scope.
+		$el = $el || $( document );
 		$el.find( '.wzcf-readonly' ).addBack( '.wzcf-readonly' ).find( 'input:not([type="hidden"]), textarea' ).prop( 'readOnly', true );
 	}
 

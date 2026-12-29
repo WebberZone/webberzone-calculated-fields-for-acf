@@ -14,7 +14,7 @@
  * Plugin Name: WebberZone Calculated Fields for ACF
  * Plugin URI:  https://github.com/WebberZone/webberzone-calculated-fields-for-acf
  * Description: Calculate Advanced Custom Fields values with formulas: maths, logic, text, dates, repeaters and related posts.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      WebberZone
  * Author URI:  https://webberzone.com
  * License:     GPL-2.0+
@@ -42,7 +42,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @since 1.0.0
  */
 if ( ! defined( 'WZCF_VERSION' ) ) {
-	define( 'WZCF_VERSION', '1.0.0' );
+	define( 'WZCF_VERSION', '1.0.1' );
 }
 
 /**
